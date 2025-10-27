@@ -1,0 +1,234 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9fafb;
+  margin: 0;
+  padding: 0;
+  color: #1f2937;
+}
+
+/* Container chứa title + nút add */
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 32px 10px;
+}
+
+.top-row h2 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+#add-topic-btn {
+  padding: 6px 14px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#add-topic-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Form thêm chủ đề */
+#topic-form {
+  margin: 16px 32px;
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+#topic-input {
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 9999px;
+  font-size: 14px;
+  background-color: white;
+  outline: none;
+  transition: border-color 0.2s;
+  flex: 1;
+  min-width: 0;
+}
+
+#topic-input:focus {
+  border-color: #2563eb;
+}
+
+#topic-form button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 9999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#save-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+#save-btn:hover {
+  background-color: #1d4ed8;
+}
+
+#cancel-btn {
+  background-color: #ef4444;
+  color: white;
+}
+
+#cancel-btn:hover {
+  background-color: #dc2626;
+}
+
+/* Container cho search input và select filter */
+.actions {
+  display: flex;
+  gap: 12px;
+  padding: 10px 32px 20px;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* input tìm kiếm mở rộng hết chiều rộng còn lại */
+#search-input {
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 9999px;
+  font-size: 14px;
+  background-color: white;
+  outline: none;
+  transition: border-color 0.2s;
+  flex: 1;
+  min-width: 0;
+}
+
+#search-input:focus {
+  border-color: #2563eb;
+}
+
+/* select chọn danh mục */
+#filter-select {
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 9999px;
+  font-size: 14px;
+  background-color: white;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 240px;
+  flex-shrink: 0;
+}
+
+#filter-select:focus {
+  border-color: #2563eb;
+}
+table {
+  width:60%; /* Chiếm trọn khung chứa */
+  max-width: calc(100% - 64px); /* Giới hạn rộng tối đa */
+  margin: 0 auto 32px; /* Căn giữa với lề ngang */
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+
+th,
+td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  color: #374151;
+}
+
+td {
+  color: #374151;
+}
+
+td:first-child,
+th:first-child {
+  text-align: center;
+  width: 100px;
+}
+
+td:last-child {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+td button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+td button:nth-child(1) {
+  background-color: #facc15;
+  color: #1f2937;
+}
+
+td button:nth-child(1):hover {
+  background-color: #eab308;
+}
+
+td button:nth-child(2) {
+  background-color: #ef4444;
+  color: white;
+}
+
+td button:nth-child(2):hover {
+  background-color: #dc2626;
+}
+
+
+.search-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap; /* để responsive tốt hơn */
+}
+
+.search-child01 {
+  flex: 1;
+  display: flex;
+  gap: 10px;
+}
+
+.search-child02 {
+  margin-left: 10px;
+}
+
+.topic-manage-button {
+  margin-left: auto;
+}
+
+.link-manage-topic {
+  padding: 8px 18px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.link-manage-topic:hover {
+  background-color: #0056b3;
+}

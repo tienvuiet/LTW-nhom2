@@ -1,0 +1,140 @@
+@font-face {
+    font-family: 'PFBeauSansProBook';
+    src: url('../assets_flow1/fonts/PFBeauSansPro-Book.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'PFBeauSansProBook', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f8f9fc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+nav {
+    padding: 8px 48px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 100px;
+    padding-right: 100px;
+    background-color: white;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.head-2 .head-child-1 {
+    padding-right: 48px;
+}
+
+a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    color: #1D2939;
+}
+
+select {
+    color: #F37142;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    border: none;
+    padding-right: 8px;
+}
+
+nav .head-2 {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+}
+
+.head-2 .head-child-1 {
+    display: flex;
+    gap: 24px;
+}
+
+.head-2 .head-child-2 {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+
+}
+
+.head-2 .head-child-2 div {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.head-2 .head-child-2 div img:nth-of-type(1) {
+    width: 32px;
+    height: 32px;
+}
+
+.head-2 .head-child-2 h1 {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    padding-left: 8px;
+}
+
+.head-2 .head-child-2 img:nth-of-type(2) {
+    width: 40px;
+    height: 40px;
+}
+
+#login {
+    border-radius: 8px;
+    padding: 10px 20px;
+    background-color: #f8a81e;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3 ease, transform 0.3s ease;
+}
+
+#login:hover {
+    background-color: #f3a41d;
+    transform: scale(1.01);
+}
+
+.login-container {
+    position: relative;
+}
+
+#loginMenu {
+    top: 60px;
+    left: 0px;
+    flex-direction: column;
+    position: absolute;
+    background-color: #ffffff;
+    box-shadow: 1px 1px 10px 5px #eeeeee;
+    border-radius: 4px;
+    width: 200px;
+    z-index: 100;
+    display: none;
+}
+
+#loginMenu a {
+    width: 100%;
+    height: 100%;
+    font-size: 16px;
+    font-weight: 700;
+    transition: 0.3 ease;
+    padding: 10px;
+}
+
+#loginMenu a:hover {
+    background-color: #f0f0f0ff;
+}

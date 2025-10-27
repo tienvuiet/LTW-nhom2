@@ -1,0 +1,58 @@
+/* Đảm bảo overCheckLine bao phủ toàn màn hình và có lớp xám trong suốt */
+.overCheckLine {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Lớp xám trong suốt */
+    display: none; /* Ẩn mặc định */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Đảm bảo nằm trên các phần tử khác */
+}
+
+/* Định dạng checkLine để căn giữa và có giao diện đẹp */
+.checkLine {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+}
+
+/* Định dạng các nút trong checkLine */
+.buttonCheckLine {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.buttonCheckLineOut, .buttonCheckLineConfirm {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.buttonCheckLineOut {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.buttonCheckLineConfirm {
+    background-color: #0BA5EC;
+    color: white;
+}
+
+/* Ẩn các phần tử khác khi checkLine hiển thị */
+.textListen, .functionListen, .audioCorrect, .audioFalse, .completeLesson, .overlay {
+    display: none;
+}
+
+.explain {
+    visibility: hidden;
+}

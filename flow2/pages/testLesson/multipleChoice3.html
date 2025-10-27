@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../css/textLesson.css">
+    <link rel="stylesheet" href="../../css/audioLesson.css">
+    <link rel="stylesheet" href="../../css/testLesson.css">
+    <link rel="stylesheet" href="../../css/multipleChoice3.css">
+</head>
+
+<body>
+    <!-- Phần bên trên -->
+    <nav id="navTopLesson"></nav>
+
+
+    <main>
+        <!-- phần bên trái -->
+        <div id="navLeftLesson"></div>
+        <!-- Phần bên phải -->
+
+
+
+        <div class="total_right">
+            <!-- Phần tiêu đề bài học -->
+            <div class="navVideo">
+                <div class="navVideo_left">
+                    <img src="../../asset/tdBKT.png" alt="">
+                    <div class="navVideo_left_text">
+                        <h3>Tên bài học</h3>
+                        <p>Đánh giá mức độ hiểu bài qua các bài kiểm tra tương tác</p>
+                    </div>
+                </div>
+                <div class="navVideo_right">
+                    <a href="../testLesson/multipleChoice2.html"><div class="transferPost">&#8592; Bài trước</div></a>
+                    <a href="../testLesson/multipleChoice4.html"><div class="transferPost">Bài tiếp theo &#8594;</div></a>
+                </div>
+            </div>
+
+
+
+
+
+            <!-- Phần kéo thả thẻ -->
+            <div class="dragDropCards">
+                <p class="numberSentenceDrag"><span>Câu </span><span>1</span><span>/</span><span>6</span></p>
+                <p class="titleDrag">Chọn từ vào ô trống</p>
+                <p class="contentDrag"> <span class="hightLightDrag">私はグエン・タイ・デュイです。</span> 郵政通信技術大学の学生です 私は <br>
+                    エン・タイ・デュはグエン・タイ・デュイです
+                    <span id="drop"></span> 私はグエン・タイ・デュイで
+                </p>
+
+
+                <div class="replyDrop" id="answer">
+                    <div class="replyDrop1" draggable="true">
+                        郵政通
+                    </div>
+                    <div class="replyDrop1" draggable="true">
+                        学の学
+                    </div>
+                    <div class="replyDrop1" draggable="true">
+                        私は
+                    </div>
+                    <div class="replyDrop1" draggable="true">
+                        タイ・デ
+                    </div>
+                </div>
+                <!-- <div class="dragDropCards1">
+                    
+                </div> -->
+            </div>
+
+            <!-- Phần giải thích đáp án -->
+            <div class="explain">
+                <p class="explainTile">Giải Thích: </p>
+                <p><span>私はグエン・タイ・デュイです。</span>郵政通信技術大学の学生です 私は</p>
+            </div>
+
+
+            <!-- Quay lại câu trước và kiểm tra -->
+            <div class="functionListen">
+                <div><img src="../../asset/cautruoc.png" alt=""></div>
+                <div><img src="../../asset/Button (4).png" alt=""></div>
+            </div>
+            <!-- Đáp án đúng -->
+            <div class="audioCorrect">
+                <div class="audioCorrect1">
+                    <img src="../asset/Frame 1000007307.png" alt="">
+                    <div class="audioCorrect2">
+                        <p>Chính xác! Làm tốt lắm</p>
+                        <p>Hãy tiếp tục phát huy</p>
+                    </div>
+                </div>
+                <div class="audioCorrect3">
+                    <img src="../asset/tiepTuc.png" alt="">
+                </div>
+            </div>
+            <!-- Đáp án sai -->
+            <div class="audioFalse">
+                <div class="audioFalse1">
+                    <img src="../asset/baoSai.png" alt="">
+                    <div class="audioFalse2">
+                        <p>Chưa chính xác!</p>
+                        <p>Hãy xem lời giải để hiểu bài nhé</p>
+                    </div>
+                </div>
+                <div class="audioFalse3">
+                    <img src="../asset/tiepTucDo.png" alt="">
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Overlay làm mờ nền -->
+        <div class="overlay" id="overlay"></div>
+        <!-- Hoàn thành bài học -->
+        <div class="completeLesson">
+            <div>
+                <img src="../asset/Frame 1000007264.png" alt="">
+                <p class="titleCompleteLesson">Hoàn thành bài học</p>
+                <div class="completeLesson2">
+                    <div class="completeLesson2Left">
+                        <div class="scoreboard">
+                            Điểm của bạn
+                        </div>
+                        <div class="numberScoreboard">
+                            <p><span>3</span><span>/</span><span>5</span></p>
+                        </div>
+                    </div>
+                    <div class="completeLesson2Right">
+                        <img src="../asset/Frame 1000007095.png" alt="">
+                        <div class="completeLesson2RightInside">
+                            <img src="../asset/Object 1.png" alt="">
+                            <p>54</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="completeLesson30">
+                <div class="completeLesson3">
+                    <div>
+                        <img src="../asset/lamLai.png" alt="">
+                    </div>
+                    <div>
+                        <img src="../asset/hocTiep.png" alt="">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- Dặn dò trước khi kiểm tra -->
+        <div class="checkLine">
+            <img src="../asset/IconDanDoTest (2).png" alt="">
+            <p class="textAdvice">Bạn cần đạt <span>70 điểm</span> để vượt qua bài test</p>
+            <div class="buttonCheckLine">
+                <button class="buttonCheckLineOut">Thoát</button>
+                <button class="buttonCheckLineConfirm">Xác nhận</button>
+            </div>
+        </div>
+
+    </main>
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/multipleChoice3.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,325 @@
+.total_right {
+    padding-bottom: 0px;
+}
+
+.textListen {
+    text-align: center;
+    /* display: flex; */
+    flex-direction: column;
+    gap: 24px;
+}
+
+.numberSentence {
+    font-size: 14px;
+    color: #676767;
+    margin-top: 32px;
+}
+
+.numberSentence span {
+    color: #676767;
+}
+
+.titleWord {
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 24px;
+    color: #3D3D3D;
+}
+
+.textListen img {
+    margin-top: 24px;
+}
+
+.questionContent {
+    line-height: 31px;
+    /* Khoảng cách dòng */
+    margin-top: 24px;
+    font-size: 24px;
+    margin-bottom: 80px;
+}
+
+.questionContent input {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid #D9D9D9;
+}
+
+.questionContent2 {
+    color: #F37142;
+}
+
+/* Quay lại câu trước và kiểm tra */
+.functionListen {
+    display: flex;
+    justify-content: space-between;
+    width: 1108px;
+    padding: 54px 16px;
+    border-top: 1px solid #D9D9D9;
+    /* display: none; */
+}
+
+
+
+/* Khen thưởng đáp án đúng */
+.audioCorrect {
+    display: flex;
+    justify-content: space-between;
+    width: 1108px;
+    padding: 54px 16px;
+    border-top: 1px solid #12B76A;
+    background-color: #D1FADF;
+    border-radius: 0 0 16px 16px;
+    height: 162.8px;
+    display: none;
+}
+
+.audioCorrect1 {
+    display: flex;
+    gap: 24px;
+}
+
+.audioCorrect2 p:nth-child(1) {
+    font-size: 32px;
+    font-weight: 700;
+    color: #12B76A;
+    margin-bottom: 0px;
+}
+
+.audioCorrect2 p:nth-child(2) {
+    font-size: 14px;
+    color: #676767;
+}
+
+.audioCorrect3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Đáp án sai nè!!! */
+.audioFalse {
+    display: flex;
+    justify-content: space-between;
+    width: 1108px;
+    padding: 54px 16px;
+    border-top: 1px solid #F04438;
+    background-color: #FEF3F2;
+    border-radius: 0 0 16px 16px;
+    height: 162.8px;
+    display: none;
+}
+
+.audioFalse1 {
+    display: flex;
+    gap: 24px;
+}
+
+.audioFalse2 p:nth-child(1) {
+    font-size: 32px;
+    font-weight: 700;
+    color: #F04438;
+    margin-bottom: 0px;
+}
+
+.audioFalse2 p:nth-child(2) {
+    font-size: 14px;
+    color: #676767;
+}
+
+.audioFalse3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Hoàn thành bài học */
+.completeLesson {
+    display: none;
+    /* display: flex; */
+    flex-direction: column;
+    width: 800px;
+    /* Kích thước popup trong hình */
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    /* Hiệu ứng bóng */
+    padding-top: 64px;
+    text-align: center;
+    position: fixed;
+    /* Hiển thị trên tất cả */
+    top: 50%;
+    /* Canh giữa theo chiều dọc */
+    left: 50%;
+    /* Canh giữa theo chiều ngang */
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+    /* Đảm bảo nằm trên cùng */
+    border: 1px solid #d9d9d9;
+    /* Viền giống hình */
+}
+
+/* Overlay làm mờ nền */
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+/* Khi overlay và completeLesson hiển thị */
+/* .overlay.active {
+    display: block;
+} */
+
+.completeLesson2 {
+    display: flex;
+
+    gap: 24px;
+    margin-bottom: 27px;
+    justify-content: center;
+}
+
+.completeLesson2Left {
+    position: relative;
+}
+
+.scoreboard {
+    width: 108px;
+    height: 85px;
+    color: white;
+    background-color: #32D583;
+    border-radius: 8px;
+    padding: 2px;
+    position: relative;
+}
+
+.numberScoreboard {
+    width: 104px;
+    height: 59px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.numberScoreboard {
+    position: absolute;
+    font-size: 18px;
+    color: #32D583;
+    font-weight: 700;
+    top: 24px;
+    left: 2.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.completeLesson2Left span {
+    font-size: 18px;
+    color: #32D583;
+    font-weight: 700;
+}
+
+.completeLesson2Right {
+    position: relative;
+}
+
+.completeLesson2RightInside {
+    position: absolute;
+    display: flex;
+    gap: 6px;
+    top: 44px;
+    left: 27px;
+}
+
+.completeLesson2RightInside p {
+    font-size: 18px;
+    font-weight: 700;
+    color: #F5B64A;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.titleCompleteLesson {
+    font-size: 24px;
+    font-weight: 700;
+    color: #F5B64A;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.completeLesson3 {
+    display: flex;
+    width: 672px;
+    justify-content: space-between;
+}
+
+.completeLesson30 {
+    padding: 40px 64px;
+    border-top: 1px solid #D9D9D9;
+}
+
+.inputAudioAnswer {
+    padding: 10px;
+    border: 1px solid #D9D9D9;
+    border-radius: 8px;
+    /* height: 60px; */
+    font-size: 20px;
+    width: 560px;
+}
+
+.inputAudioAnswer:focus {
+    outline: 2px solid #F5B64A;
+    /* border: 1px solid #F5B64A; */
+}
+
+.audioAnswer {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 80px;
+}
+
+.textListen {
+    font-size: 24px;
+    color: #3D3D3D;
+}
+
+.textListen1 {
+    margin-top: 24px;
+    margin-bottom: 80px;
+    width: 1000px;
+    line-height: 1.5;
+}
+
+#answerListen {
+    padding: 2px 10px;
+    font-size: 24px;
+    border: 1px solid #D9D9D9;
+    border-radius: 8px;
+}
+
+#answerListen:focus {
+    outline: 2px solid #F5B64A;
+    /* border: 1px solid #F5B64A; */
+}
+
+.explain {
+    display: flex;
+    flex-direction: column;
+    width: 1108px;
+    text-align: left;
+    padding: 16px;
+}
+.explainTile {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+.explain {
+    visibility: hidden;
+}

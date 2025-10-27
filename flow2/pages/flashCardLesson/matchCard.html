@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../css/matchCard.css">
+</head>
+
+<body>
+    <!-- Phần bên trên -->
+    <nav id="navTopLesson"></nav>
+
+
+    <main>
+        <!-- phần bên trái -->
+        <div id="navLeftLesson"></div>
+        <!-- Phần bên phải -->
+
+
+
+        <div class="total_right">
+            <div class="navVideo">
+                <div class="navVideo_left">
+                    <img src="../../asset/iconPDFtitle.png" alt="">
+                    <div class="navVideo_left_text">
+                        <h3>Tên bài học</h3>
+                        <p>Lật thẻ, ôn bài - vừa vui vừa hiệu quả.</p>
+                    </div>
+                </div>
+                <div class="navVideo_right">
+                    <a href=""><img src="../../asset/Button.png" alt=""></a>
+                    <a href=""><img src="../../asset/Button (1).png" alt=""></a>
+                </div>
+            </div>
+
+            <!-- PHẦN FlashCard -->
+            <div class="flashCard">
+                <img class="background_flashCard" src="../../asset/background_flashCard.jpg" alt="">
+                <div class="flashCard_content">
+                    <div class="flashCard_head">
+                        <div class="text_head">
+                            <h1>Thời gian kiểm tra</h1>
+                            <div>
+                                <span id="timer">00:00 giây</span>
+                            </div>
+                        </div>
+                        <div>
+                            <button class="btn_off" id="submit">
+                                <img src="../../asset/off.png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flashCard_body">
+                        <table id="cardTable" style="background-color: #FBE3B9CC; border-radius: 16px;"></table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    <div class="overlay-finish">
+        <div class="overlay-content">
+            <div>
+                <img src="../../asset/Frame 1000007264.png" alt="">
+            </div>
+            <div class="overlay-title">Hoàn thành bài học!</div>
+            <div class="progress-summary">
+                <div class="Scored">
+                    <div class="progress-label">Kết quả</div>
+                    <div class="progress-count" id="ScoredCount">0</div>
+                </div>
+                <div class="Record">
+                    <div class="progress-label">Kỷ lục</div>
+                    <div class="progress-count" id="RecordCount">0</div>
+                </div>
+            </div>
+        </div>
+        <div class="overlay-buttons">
+            <button class="btn-back" style="border: none; background: none;">
+                <img src="../../asset/QuayVe.png" alt="">
+            </button>
+            <button class="btn-retry" id="resetBtn" style="border: none; background: none;">
+                <img src="../../asset/HocLai.png" alt="">
+            </button>
+        </div>
+    </div>
+    <div id="overlay"></div>
+    <script src="../../js/matchCard.js"></script>
+</body>
+
+</html>

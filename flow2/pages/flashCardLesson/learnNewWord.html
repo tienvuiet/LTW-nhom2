@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../css/learnNewWord.css">
+</head>
+
+<body>
+    <!-- Phần bên trên -->
+    <nav id="navTopLesson"></nav>
+
+
+    <main>
+        <!-- phần bên trái -->
+        <div id="navLeftLesson"></div>
+        <!-- Phần bên phải -->
+
+
+
+        <div class="total_right">
+            <div class="navVideo">
+                <div class="navVideo_left">
+                    <img src="../../asset/iconPDFtitle.png" alt="">
+                    <div class="navVideo_left_text">
+                        <h3>Tên bài học</h3>
+                        <p>Lật thẻ, ôn bài - vừa vui vừa hiệu quả.</p>
+                    </div>
+                </div>
+                <div class="navVideo_right">
+                    <a href=""><img src="../../asset/Button.png" alt=""></a>
+                    <a href=""><img src="../../asset/Button (1).png" alt=""></a>
+                </div>
+            </div>
+
+            <!-- PHẦN FlashCard -->
+            <div class="flashCard">
+                <img class="background_flashCard" src="../../asset/background_flashCard.jpg" alt="">
+
+                <div class="content-on-image">
+                    <img class="board" src="../../asset/Frame 1000007337.png" alt="">
+                    <div class="text_flashCard">
+                        <h1 id="japaneseText">私は</h1>
+                    </div>
+                    <div>
+                        <button class="btn_sound" id="soundBtn">
+                            <img src="../../asset/Frame 1000007185.png" alt="">
+                        </button>
+                    </div>
+                    <div class="content_flashCard">
+                        <div>
+                            <button class="btn_left" id="XBtn">
+                                <img src="../../asset/X.png" alt="">
+                                <p>Chưa thuộc</p>
+                            </button>
+                        </div>
+                        <div>
+                            <span class="progress-text" id="progressText">1/21</span>
+                        </div>
+                        <div>
+                            <button class="btn_right" id="VBtn">
+                                <img src="../../asset/V.png" alt="">
+                                <p>Đã thuộc</p>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <button class="btn_off" id="submit">
+                        <img src="../../asset/off.png" alt="">
+                    </button>
+                </div>
+                <div>
+                    <img class="hover1" src="../../asset/Frame 1000007329.png" alt="">
+                    <img class="hover2" src="../../asset/Frame 1000007329.png" alt="">
+                    <img class="hover3" src="../../asset/Frame 1000007329.png" alt="">
+                </div>
+            </div>
+        </div>
+
+    </main>
+    <div class="overlay-finish">
+        <div class="overlay-content">
+            <div>
+                <img src="../../asset/Frame 1000007264.png" alt="">
+            </div>
+            <div class="overlay-title">Hoàn thành bài học!</div>
+            <div class="progress-summary">
+                <div class="learned">
+                    <div class="progress-label">Đã thuộc</div>
+                    <div class="progress-count" id="learnedCount">0</div>
+                </div>
+                <div class="not-learned">
+                    <div class="progress-label">Chưa thuộc</div>
+                    <div class="progress-count" id="notLearnedCount">0</div>
+                </div>
+            </div>
+        </div>
+        <div class="overlay-buttons">
+            <button class="btn-back" style="border: none; background: none;">
+                <img src="../../asset/QuayVe.png" alt="">
+            </button>
+            <button class="btn-retry" id="resetBtn" style="border: none; background: none;">
+                <img src="../../asset/HocLai.png" alt="">
+            </button>
+        </div>
+    </div>
+
+    <div id="overlay"></div>
+    <script src="../../js/learnNewWord.js"></script>
+</body>
+
+</html>

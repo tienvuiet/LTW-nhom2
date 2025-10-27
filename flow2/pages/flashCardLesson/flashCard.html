@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../css/flashCardLesson.css">
+</head>
+
+<body>
+    <!-- Phần bên trên -->
+    <nav id="navTopLesson"></nav>
+
+
+    <main>
+        <!-- phần bên trái -->
+        <div id="navLeftLesson"></div>
+        <!-- Phần bên phải -->
+
+
+
+        <div class="total_right">
+            <div class="navVideo">
+                <div class="navVideo_left">
+                    <img src="../../asset/iconPDFtitle.png" alt="">
+                    <div class="navVideo_left_text">
+                        <h3>Tên bài học</h3>
+                        <p>Chậm dãi, từ tốn hiểu nắm chắc kiến thức theo cách của bạn.</p>
+                    </div>
+                </div>
+                <div class="navVideo_right">
+                    <a href=""><img src="../../asset/Button.png" alt=""></a>
+                    <a href=""><img src="../../asset/Button (1).png" alt=""></a>
+                </div>
+            </div>
+
+            <!-- PHẦN FlashCard -->
+            <div class="flashCard">
+                <img class="background_flashCard" src="../../asset/background_flashCard.jpg" alt="">
+                <div class="content-on-image">
+                    <img class="board" src="../../asset/Frame 1000007337.png" alt="">
+                    <div class="card-container">
+                        <div class="card">
+                            <h1 class="card-face front" id="japaneseText">私は</h1>
+                            <h1 class="card-face back" id="vietnamText">xin chao </h1>
+                        </div>
+
+                    </div>
+                    <div>
+                        <button class="btn_sound" id="soundBtn">
+                            <img src="../../asset/Frame 1000007185.png" alt="">
+                        </button>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                    <div class="content_flashCard">
+                        <div>
+                            <button id="prevBtn" class="btn_left" onclick="decreaseProgress()">
+                                <img src="../../asset/Frame 1000007228.png" alt="">
+                            </button>
+                        </div>
+                        <span class="progress-text" id="progressText">1/21</span>
+                        <div>
+                            <button id="nextBtn" class="btn_right" onclick="increaseProgress()">
+                                <img src="../../asset/Frame 1000007229.png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flashCard_bottom">
+                        <h1>Trò chơi ôn tập</h1>
+                        <div class="flashCard_bottom_btn">
+                            <div>
+                                <button class="btn_game1"
+                                    onclick="location.href='../../pages/flashCardLesson/learnNewWord.html'">
+                                    <img src="../../asset/HocTuMoi.png" alt="">
+                                </button>
+                            </div>
+                            <div>
+                                <button class="btn_game2"
+                                    onclick="location.href='../../pages/flashCardLesson/matchCard.html'">
+                                    <img src="../../asset/GhepThe.png" alt="">
+                                </button>
+                            </div>
+                            <div>
+                                <button class="btn_game3"
+                                    onclick="location.href='../../pages/flashCardLesson/checkNewWord.html'">
+                                    <img src="../../asset/TuMoi.png" alt="">
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+    </main>
+    <script src="../../js/flashCard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../flow1/css_flow1/nav.css">
+    <link rel="stylesheet" href="../../flow1/css_flow1/footer.css">
+    <link rel="stylesheet" href="../../flow4/css/login-logout.css">
+    <link rel="stylesheet" href="../css/exams.css">
+    <title>bài thi</title>
+</head>
+
+<body>
+   <nav id="nav">
+        <div class="head-1">
+            <img src="../../flow1/assets_flow1/images/logoMankai.png" alt="">
+        </div>
+        <div class="head-2">
+            <div class="head-child-1">
+                <a href="#">Thi thử mỗi ngày</a>
+                <a href="#">Chủ đề</a>
+                <select name="" id="">
+                    <option value="">Học tập</option>
+                </select>
+            </div>
+            <div class="head-child-2">
+
+                <div class="login-container">
+                    <div id="login">Đăng nhập</div>
+                    <div id="loginMenu" class="login-menu">
+                        <a href="../../flow4/html/login-students.html">Login Students</a>
+                        <a href="../../flow4/html/login-admin.html">Login Admin</a>
+                    </div>
+                </div>
+
+                <div class="avatar-container">
+                    <img src="../../flow1/assets_flow1/images/Avatar.png" alt="Avatar" id="avatarImage">
+                    <div id="avatarMenu" class="avatar-menu">
+                        <a href="../../flow4/html/dashboard.html" id="adminLink">Quản lý admin</a>
+                        <a href="#" id="infoLink">Thông tin cá nhân</a>
+                        <a href="../../flow4/html/login-students.html" id="logout">Đăng xuất</a>
+                    </div>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </nav>
+    <main>
+        <header>
+            <div class="navigationBar">
+                <img id="backHeader" src="../asset/Chevron.png" alt="">
+                <img id="moveHeader" src="../asset/Chevron (1).png" alt="">
+                <div id="homeExams">Trang chủ / </div>
+                <div id="mockExamWithMankai"> Thi thử cùng Mankai / </div>
+                <div id="nOneExamPaper"> Đề thi N1 / </div>
+            </div>
+            <div class="submitAndText">
+                <div class="JLPT_N_one_Exam_Paper_one">Bài thi JLPT N1 Số 1</div>
+                <button id="submit">nộp bài</button>
+            </div>
+            <div class="examProcess">
+                <button id="Kanji_Vocabulary">Chữ Hán - Từ vựng</button>
+                <div class="right_Kanji_Vocabulary">----</div>
+                <img src="../asset/Frame 1000007270.png" alt="">
+                <div class="left_Grammar_Reading">----</div>
+                <button id="Grammar_Reading">Ngữ pháp - Đọc hiểu</button>
+                <div class="right_Grammar_Reading">----</div>
+                <img src="../asset/Frame 1000007271.png" alt="">
+                <div class="left_Listening_Comprehension">----</div>
+                <button id="Listening_Comprehension">Nghe hiểu</button>
+            </div>
+        </header>
+        <section>
+            <div class="Question_group_content ">
+                <div class="listenQuestion">
+                    <div class="listen_Content_of_Question_Group">Nội dung nhóm câu hỏi 1</div>
+                    <div id="Title_question_listen">
+                        エン・タイ・デュはグエン・タイ・デュイです エン・タイ・デュはグエン・タイ・デュイですエン・タイ・デュはグエン・タイ・デュイです グエン・タイ・デュイです エン・タグエン・タイ・デュイです
+                        エン・タ
+                    </div>
+                    <div class="speakerFrame">
+                        <button id="speaker"><img src="../asset/volume-high.png" alt=""></button>
+                        <div id="video"></div>
+                    </div>
+                    <div id="textQuestionListen">
+                        <div>1.あかい ぼーるぺんは ありますか。</div>
+                        <button class="displayAnswer_listen"><img src="../asset/arrow-down.png" alt=""></button>
+                    </div>
+                    <div class="textQuestionListen_answer">
+                        <div class="Title_with_an_Answer_listen">
+                            <div>2.あかい ぼーるぺんは ありますか。</div>
+                            <button class="displayAnswer_listen"><img src="../asset/arrow-down.png" alt=""></button>
+                        </div>
+
+                        <div class="optionAnswer_listen">
+                            <button class="chooseAnswer_listen">
+                                <div class="beginTextOptionChoose_listen">A</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+                            <button class="option_listen">
+                                <div class="beginTextOption_listen">B</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+                            <button class="option_listen">
+                                <div class="beginTextOption_listen">C</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+                            <button class="option_listen">
+                                <div class="beginTextOption_listen">D</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+
+
+                        </div>
+                    </div>
+                </div>
+                <div class="notListenQuestion">
+                    <div class="listenNot_Content_of_Question_Group">Nội dung nhóm câu hỏi 1</div>
+                    <div id="Title_question_listen_not">こんにちは こんにちは    A んにち    B んにち  </div>
+                    <div class="textQuestionListen_answer" >
+                        <div class="Title_with_an_Answer_listen">
+                            <div>1. あかい ぼーるぺんは ありますか。</div>
+                            <button class="displayAnswer_listen"><img src="../asset/arrow-down (1).png" alt=""></button>
+                        </div>
+                        <div class="optionAnswer_listen">
+                            <button class="chooseAnswer_listen">
+                                <div class="beginTextOptionChoose_listen">A</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+                            <button class="option_listen">
+                                <div class="beginTextOption_listen">B</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+                            <button class="option_listen">
+                                <div class="beginTextOption_listen">C</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+                            <button class="option_listen">
+                                <div class="beginTextOption_listen">D</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+
+
+                        </div>
+                    </div>
+                    <div class="textQuestionListen_answer" >
+                        <div class="Title_with_an_Answer_listen">
+                            <div>1. あかい ぼーるぺんは ありますか。</div>
+                            <button class="displayAnswer_listen"><img src="../asset/arrow-down (1).png" alt=""></button>
+                        </div>
+                        <div class="optionAnswer_listen">
+                            <button class="chooseAnswer_listen">
+                                <div class="beginTextOptionChoose_listen">A</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+                            <button class="option_listen">
+                                <div class="beginTextOption_listen">B</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+                            <button class="option_listen">
+                                <div class="beginTextOption_listen">C</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+                            <button class="option_listen">
+                                <div class="beginTextOption_listen">D</div>
+                                <div style="margin-top: 16px;">こんにちは</div>
+                            </button>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="changeSentences">
+                <div class="changeSentences_text">Ngữ pháp - Đọc hiểu</div>
+                <div class="timeExam">
+                    <div class="timeExam_text">Thời gian còn lại:</div>
+                    <div id="timeExam_number">00:45:00</div>
+                </div>
+                <div class="changeSentences_list_text">Danh sách câu hỏi</div>
+                <div class="setOfQuestion">
+                    <div class="setOfQuestion_text">Nhóm câu hỏi 1</div>
+                    <div class="setOfQuestion_buttons">
+                        <button class="setOfQuestion_btnChoice">1</button>
+                        <button class="setOfQuestion_btn">2</button>
+                        <button class="setOfQuestion_btnChoice">3</button>
+                        <button class="setOfQuestion_btn">4</button>
+                        <button class="setOfQuestion_btn">5</button>
+                        <button class="setOfQuestion_btn">6</button>
+                        <button class="setOfQuestion_btn">7</button>
+                    </div>
+                </div>
+                <div class="setOfQuestion">
+                    <div class="setOfQuestion_text">Nhóm câu hỏi 1</div>
+                    <div class="setOfQuestion_buttons">
+                        <button class="setOfQuestion_btnChoice">1</button>
+                        <button class="setOfQuestion_btn">2</button>
+                        <button class="setOfQuestion_btnChoice">3</button>
+                        <button class="setOfQuestion_btn">4</button>
+                        <button class="setOfQuestion_btn">5</button>
+                        <button class="setOfQuestion_btn">6</button>
+                        <button class="setOfQuestion_btn">7</button>
+                    </div>
+                </div>
+                <div class="setOfQuestion">
+                    <div class="setOfQuestion_text">Nhóm câu hỏi 1</div>
+                    <div class="setOfQuestion_buttons">
+                        <button class="setOfQuestion_btnChoice">1</button>
+                        <button class="setOfQuestion_btn">2</button>
+                        <button class="setOfQuestion_btnChoice">3</button>
+                        <button class="setOfQuestion_btn">4</button>
+                        <button class="setOfQuestion_btn">5</button>
+                        <button class="setOfQuestion_btn">6</button>
+                        <button class="setOfQuestion_btn">7</button>
+                    </div>
+                </div>
+                <div class="switchParts_and_exit">
+                    <button id="exit">Thoát</button>
+                    <button id="switchParts">Chuyển phần</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="finish_the_test_Structure">
+        <div class="finish_the_test_Structure_interface">
+            <div >
+                <img src="../asset/Frame 1000007264.png" alt=""> 
+             </div>
+             <div class="title_finish_the_test_Structure">Hoàn thành bài thi</div>
+             <div class="completed_items_Structure">
+                 <div class="Structure_vocabulary">
+                     <div class="completed_items_Structure_text">Từ vựng</div>
+                     <div class="Vocabulary_box_Structure">30/35</div>
+                 </div>
+                 <div class="Structure_reading_comprehension">
+                    <div class="completed_items_Structure_text">Đọc hiểu</div>
+                     <div class="Structure_reading_comprehension_box">30/31</div>
+                 </div>
+                 <div class="Structure_listening_comprehension">
+                     <div class="completed_items_Structure_text">nghe hiểu</div>
+                     <div class="Structure_listening_comprehension_box">27/27</div>
+                 </div>
+             </div>
+        </div>
+        
+
+        <div class="finish_the_test_Structure_btn">
+            <a href="/nhom-1/flow5/html_flow5/Homepage.html"><button class="Back_to_Home_finish_the_test_Structure">Về trang chủ</button></a>
+            <button class="Continue_the_Exam_finish_the_test_Structure">Tiếp tục thi</button>
+        </div>
+    </div>
+    <div class="Confirm_section_switch">
+        <div class="Confirm_section_switch_Title">
+             <img class="icon_Confirm_section_switch" src="../asset/Icon (3).png" alt="">
+             <div class="Confirm_section_switch_text_one">Bạn xác nhận chuyển phần?</div>
+             <div class="Confirm_section_switch_text_two">Hãy đảm bảo bạn đã hoàn thành toàn bộ phần thi để đạt được kết quả tốt nhất!</div>
+        </div>
+        <div class="Confirm_section_switch_two_btn">
+            <button class="Cancel_Confirm_section_switch">Huỷ</button>
+            <button class="yes_Confirm_section_switch">Xác nhận</button>
+        </div>
+       
+    </div>
+    <div class="Exit_prompt_Notification">
+        <div class="Exit_prompt_Notification_title">
+            <img class="icon_Confirm_section_switch" src="../asset/Icon (3).png" alt="">
+             <div class="Confirm_section_switch_text_one">Bạn xác nhận thoát bài thi</div>
+             <div class="Confirm_section_switch_text_two">Kết quả bài thi của bạn sẽ được tự động lưu lại trong hệ thống.</div>
+        </div>
+        <div class="Confirm_section_switch_two_btn">
+           <a href="/nhom-1/flow3/pages/Subject_list.html"><button class="Exit_prompt_Notification_btn">Thoát</button></a> 
+            <button class="Exit_prompt_Notification_none">Làm tiếp</button>
+        </div>
+    </div>
+    <div id="overlay"></div> 
+    <script src="../../flow5/js_flow5/nav.js"></script>
+    <script src="../../flow1/js_flow1/utils.js"></script>
+    <script src="../js/exams.js"></script>
+</body>
+
+</html>

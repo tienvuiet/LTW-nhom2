@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    color: rgb(17, 17, 17);
+    font-family: "Open Sans", sans-serif;
+}
+
+#nav-hiragana {
+    display: flex;
+    width: 240px;
+    background-color: white;
+    padding-top: 10px;
+    height: 120vh;
+}
+
+/* Thẻ con bên trái*/
+.list-hiragana {
+    display: flex;
+    flex-direction: column;
+    background-color: #f37142;
+    padding: 15px;
+    border-top-right-radius: 12px;
+    border-top-left-radius: 12px;
+}
+
+.container-left {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.list-hiragana div {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.list-hiragana ul {
+    display: flex;
+    gap: 5px;
+    list-style-type: none;
+}
+
+.list-hiragana li {
+    color: #FAFAFA;
+    font-size: 14px;
+}
+
+.item-hiragana {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.item-hiragana button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: start;
+    transition: 0.1s ease, transform 0.1s ease;
+}
+
+.item-hiragana button:hover {
+    background-color: #fff7f4;
+    border: 1px solid #f37142;
+    color: #f37142;
+    transform: scale(1.02);
+}

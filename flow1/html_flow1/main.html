@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script
+      src="https://kit.fontawesome.com/3a2326a308.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="../css_flow1/main.css" />
+    <link rel="stylesheet" href="../../flow1/css_flow1/nav.css" />
+    <link rel="stylesheet" href="../../flow1/css_flow1/footer.css" />
+    <link rel="stylesheet" href="../../flow4/css/login-logout.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav id="nav">
+      <div class="head-1">
+        <img src="../../flow1/assets_flow1/images/logoMankai.png" alt="" />
+      </div>
+      <div class="head-2">
+        <div class="head-child-1">
+          <a href="#">Thi thử mỗi ngày</a>
+          <a href="#">Chủ đề</a>
+          <select name="" id="">
+            <option value="">Học tập</option>
+          </select>
+        </div>
+        <div class="head-child-2">
+          <div class="login-container">
+            <div id="login">Đăng nhập</div>
+            <div id="loginMenu" class="login-menu">
+              <a href="../../flow4/html/login-students.html">Login Students</a>
+              <a href="../../flow4/html/login-admin.html">Login Admin</a>
+            </div>
+          </div>
+
+          <div class="avatar-container">
+            <img
+              src="../../flow1/assets_flow1/images/Avatar.png"
+              alt="Avatar"
+              id="avatarImage"
+            />
+            <div id="avatarMenu" class="avatar-menu">
+              <a href="../../flow4/html/dashboard.html" id="adminLink"
+                >Quản lý admin</a
+              >
+              <a href="#" id="infoLink">Thông tin cá nhân</a>
+              <a href="../../flow4/html/login-students.html" id="logout"
+                >Đăng xuất</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb-section" style="background-color: #f5fbff">
+      <div class="main">
+        <span>&lt;</span>
+        <span>&gt;</span>
+        <span></span>
+        <strong
+          ><a
+            href="../../flow5/html_flow5/Homepage.html"
+            style="text-decoration: none; color: black; font-size: 16px"
+            >Trang chủ</a
+          >
+          / Khóa học Online / Chủ đề
+        </strong>
+      </div>
+      <h2>Tiếng Nhật theo chủ đề</h2>
+
+      <!-- Grid Cards -->
+      <div class="grid" id="container-grid">
+        <!--ghi thêm -->
+      </div>
+
+      <!-- Section: Start Journey -->
+      <div class="total3">
+        <div class="startUp">
+          <div class="startUp_text">
+            <h3>Khởi động hành trình của bạn</h3>
+            <p>
+              Bước vào hành trình mới để khám phá tiềm năng và chinh phục những
+              mục tiêu của bạn ngay hôm nay.
+            </p>
+          </div>
+        </div>
+        <div class="startUp_button">
+          <a href="#"
+            ><img src="../assets_flow1/images/Button.png" alt="Bắt đầu"
+          /></a>
+          <a href="#"
+            ><img src="../assets_flow1/images/Button (2).png" alt="Khám phá"
+          /></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+    <!-- Scripts -->
+    <script src="/nhom-1/flow1/js_flow1/utils.js"></script>
+    <script src="../js_flow1/utils.js"></script>
+    <script src="../../flow5/js_flow5/nav.js"></script>
+<!--  <script src="../js_flow1/main.js"></script>-->
+  <script>
+      // hạy sau khi toàn bộ nội dung HTML đã được tải
+      document.addEventListener("DOMContentLoaded", () => {
+        // Lấy dữ liệu từ localStorage với key là 'vocabularies', nếu không có thì dùng mảng rỗng
+        const listvocab =
+          JSON.parse(localStorage.getItem("vocabularies")) || [];
+        const topics = JSON.parse(localStorage.getItem("themChuDe")) || [];
+
+        //Lấy phần tử HTML có id là 'container-grid', nơi chứa các thẻ chủ đề
+        const containerGrid = document.getElementById("container-grid");
+        function renderCards() {
+          containerGrid.innerHTML = ""; // Xóa nội dung cũ (nếu có)
+          topics.forEach((topic, index) => {
+            // Duyệt qua từng chủ đề trong danh sách
+            const count = listvocab.filter(
+              (word) => word.section === topic.text
+            ).length;
+            // Đếm số từ vựng thuộc về chủ đề hiện tại (dựa vào field `section` trong mỗi từ vựng)
+            const card = document.createElement("div");
+            // Tạo một thẻ div đại diện cho 1 chủ đề
+
+            card.className = "card"; // Gán class 'card' để áp dụng CSS
+
+            // Gán nội dung HTML cho thẻ card (bao gồm ảnh, tiêu đề, tên chủ đề, số lượng từ)
+            card.innerHTML = `
+      <img src="../assets_flow1/images/${getImageForTopic(topic.text)}" alt="${
+              topic.text
+            }" />
+        <div class="card-title">Chủ đề</div>
+        <div>${topic.text}</div>
+        <div class="card-desc">${count} từ vựng</div>
+      `;
+
+            // Thêm sự kiện khi click vào card: sẽ chuyển trang đến URL của chủ đề đó
+            card.addEventListener("click", () => {
+              window.location.href = `section.html`;
+            });
+
+            // Thêm card vào khu vực hiển thị trên giao diện
+
+            containerGrid.appendChild(card);
+          });
+        }
+
+        // Hàm ánh xạ tên chủ đề với ảnh (cần điều chỉnh theo dữ liệu của bạn)
+        function getImageForTopic(topicName) {
+          const imageMap = {
+            "Chào hỏi": "handshake_3279296 1.png",
+            "Hội thoại": "chat_3911897 1.png",
+            "Con số": "numbers_3279274 1.png",
+            "Ngày và Giờ": "calendar_3279263 1.png",
+            "Phương hướng & Địa điểm": "map_3279922 1.png",
+            "Phương tiện di lại": "delivery-truck_4779956 1.png",
+            "Địa điểm nghỉ ngơi": "home_4124417 1.png",
+            "Ăn uống": "cutlery_3651947 1.png",
+            "Mua sắm": "shopping-cart_4779930 1.png",
+            "Thành phố & Tỉnh": "buildings_5438465 1.png",
+            "Quốc gia": "flag_5872945 1.png",
+            "Danh lam thắng cảnh": "hills_3901245 1.png",
+            "Gia đình": "family_2992462 1.png",
+            "Hẹn hò": "heart_2526141 1.png",
+            "Khẩn cấp": "sos_3279167 1.png",
+            "Bệnh tật": "bandage_5877884 1.png",
+            "Câu đồng âm, khác nghĩa": "sos_3279167 1.png",
+          };
+          return imageMap[topicName] || "default-image.png";
+        }
+
+          // Hàm lấy ảnh ngẫu nhiên
+  function getRandomImage() {
+    const randomIndex = Math.floor(Math.random() * DEFAULT_IMAGES.length);
+    return DEFAULT_IMAGES[randomIndex];
+  }
+
+        // Lắng nghe sự kiện storage
+        window.addEventListener("storage", function (e) {
+          if (e.key === "themChuDe" || e.key === "themChuDe_trigger") {
+            const newTopics =
+              JSON.parse(localStorage.getItem("themChuDe")) || [];
+            topics.splice(0, topics.length, ...newTopics);
+            renderCards();
+          }
+        });
+
+
+        // Render lần đầu
+        renderCards();
+      });
+
+  </script>
+
+  </body>
+</html>

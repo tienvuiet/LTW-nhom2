@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(225, 241, 248);
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    margin-left: 120px;
+    margin-top: 40px;
+    gap: 24px;
+}
+
+.navigationBar {
+    display: flex;
+    gap: 8px;
+
+}
+
+#backHeader,
+#moveHeader {
+    width: 24px;
+    height: 24px;
+}
+
+#homeExams,
+#mockExamWithMankai,
+#nOneExamPaper {
+    font-family: ' SF Pro Display', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+
+}
+
+#homeExams,
+#mockExamWithMankai {
+    color: #848484;
+}
+
+.JLPT_N_one_Exam {
+    font-family: 'FS PF BeauSans Pro', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 40px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+    padding: 0 120px;
+    margin-top: 24px;
+    gap: 24px;
+
+}
+
+section {
+    height: 224px;
+
+    display: flex;
+    gap: 21.33px;
+}
+
+.questionBox {
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 16px;
+    width: 25%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 24px 24px;
+}
+
+.questionBox_JPN_one {
+    font-family: 'FS PF BeauSans Pro', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #676767;
+    margin-top: 8px;
+}
+
+.questionBox_test {
+    font-family: 'FS PF BeauSans Pro', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 30px;
+    color: #3D3D3D;
+    margin-top: 8px;
+}
+
+.numberPeople {
+    font-family: 'SF Pro Display', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #676767;
+    margin-top: 8px;
+}
+
+.questionBox_time {
+    font-family: 'SF Pro Display', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #676767;
+
+}
+
+.beginTheTestNow {
+    margin-top: 8px;
+    height: 48px;
+    color: #FFFFFF;
+    background-color: #F37142;
+    border: 1px solid #DD673C;
+    border-radius: 16px;
+    box-shadow: 0 2px 0 #AD502F;
+    width: 100%;
+}
+
+.total3 {
+    margin-bottom: 30px;
+    width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 32px 24px;
+    margin-top: 26px;
+}
+
+.startUp {
+    display: flex;
+    justify-content: space-between;
+}
+
+.startUp_text {
+    width: 539px;
+}
+
+.startUp_text p {
+    margin-top: 0px;
+    color: #344054;
+}
+
+.startUp_text h3 {
+    margin-bottom: 5px;
+    font-size: 24px;
+}
+
+.startUp_button {
+    display: flex;
+    gap: 16px;
+    padding-top: 25px;
+}
+
+.Notification_subject_list {
+    position: fixed;
+    width: 600px;
+    height: 450px;
+    border: 1px solid black;
+    border-radius: 3px;
+    background-color: #FFFFFF;
+    top: 130px;
+    left: 480px;
+    padding: 24px 24px;
+    display: none;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.title_Notification_subject_list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Notification_subject_list_test_structure {
+    border: 2px solid #F37142;
+    background-color: #FFF7F4;
+    height: 246px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 16px 16px;
+    gap: 4px;
+    
+}
+
+.Notification_subject_list_test_structure_Several_sections {
+    height: 190px;
+    display: flex;
+    flex-direction: column;
+    /* border: 2px solid #bab9b9; */
+    padding: 8px;
+    gap: 8px;
+}
+
+.Notification_subject_list_test_structure_item {
+    border-bottom: 2px solid #DDDDDD;
+    padding: 8px;
+
+}
+
+.Time_and_Number_of_questions_structure {
+    font-family: 'SF Pro Display', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    color: #676767;
+
+}
+
+.Go_back_and_take_the_exam_structure {
+    display: flex;
+    margin-top: 16px;
+    gap: 16px;
+    justify-content: end;
+    height: 50px;
+}
+
+.Go_back_structure {
+    width: 104px;
+    height: 48px;
+    border-radius: 16px;
+    font-family: 'FS PF BeauSans Pro', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    background-color: #FFFFFF;
+    color: #B5B5B5;
+    box-shadow: 0px 2px 0px 0px #B5B5B5;
+    border: 1px solid #B5B5B5;
+}
+
+.take_the_exam_structure {
+    width: 152px;
+    height: 48px;
+    border-radius: 16px;
+    background-color: #F37142;
+    color: #FFFFFF;
+    font-family: 'FS PF BeauSans Pro', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    border: 1px solid #AD502F;
+    box-shadow: 0px 2px 0px 0px #AD502F;
+
+}
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(128, 128, 128, 0.5); /* màu xám mờ */
+    display: none;
+    z-index: 900;
+}

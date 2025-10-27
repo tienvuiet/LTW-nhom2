@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=devi   ce-width, initial-scale=1.0">
+    <title>Dashboard Manage Admin</title>
+    <script src="https://kit.fontawesome.com/9fa2b19335.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../../flow4/css/dashboard.css">
+</head>
+
+<body>
+    <div class="container-students">
+        <!-- Phần header -->
+        <div id="header"></div>
+        <!-- Phần content Student -->
+        <div class="content-students">
+            <nav class="nav-students01">
+                <div class="nav-child01">
+                    <h2>Tổng quan về bảng điều khiển</h2>
+                    <p>Chào mừng trở lại, Admin</p>
+                </div>
+            </nav>
+            <!-- tổng thông số -->
+            <nav class="nav-students02" id="nav-students02">
+                <!-- Thêm ở dây -->
+            </nav>
+
+            <!-- Phan  footer-->
+            <footer class="container-footer">
+                <!-- Table for displaying student data -->
+                <table>
+                    <thead>
+                        <tr>
+                            <th>STT</th>
+                            <th>Họ và tên</th>
+                            <th>Khối</th>
+                            <th>Lớp</th>
+                            <th>Trạng thái</th>
+                            <th>Thông tin chi tiết</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tbody">
+                        <!-- Thêm ở đây -->
+                    </tbody>
+                </table>
+                <!-- Pagination -->
+                <div class="pagination-container" id="pagination-container">
+                    <div class="updateStudent">
+                        <p>Showing 1 to 3 of 50 entries</p>
+                    </div>
+
+                    <div class="btn-select-page">
+                        <button id="btnPrev">Previous</button>
+                        <div class="btnPages"></div>
+                        <button id="btnNext">Next</button>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script src="../../flow4/js/utils.js"></script>
+    <script src="../../flow4/js/dashboard.js"></script>
+</body>
+
+</html>

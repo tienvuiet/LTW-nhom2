@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Manage Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@400..700&family=Cedarville+Cursive&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Heebo:wght@100..900&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-- <link rel="stylesheet" href="../../css/students.css"> -->
+    <link rel="stylesheet" href="../css/courseManagement.css">
+    <link rel="stylesheet" href="../css/courseDetailManagement.css">
+    <script src="https://cdn.ckeditor.com/ckeditor5/41.4.2/classic/ckeditor.js"></script>
+    <script src="https://kit.fontawesome.com/9fa2b19335.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <!-- phần nội dung chính -->
+    <div class="container-students">
+        <!-- Phần header -->
+        <div id="header"></div>
+        <!-- Phần content Student -->
+        <div class="container-nav">
+            <nav class="nav-child01">
+                <div>
+                    <h3 style="font-size: 24px;">Quản lý bài học</h3>
+                    <span>Bài học của bạn</span>
+                </div>
+
+                <button class="btn-add-students" id="btnCourseLesson">
+                    <i class="fa-solid fa-plus"></i>
+                    <p>Thêm bài học</p>
+                </button>
+            </nav>
+
+            <!-- Phần tìm kiếm -->
+            <nav class="nav-child02">
+                <div class="search-child01">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search..." id="input-search-lesson">
+                </div>
+            </nav>
+
+            <div class="container-section-course">
+                <!-- Table for displaying student data -->
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID </th>
+                            <th>Tên bài</th>
+                            <th>Tổng số phút</th>
+                            <th>Tiến trình</th>
+                            <th>Hoạt động</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tbody">
+
+                        <tr>
+                            <td>1</td>
+                            <td>Bài 1</td>
+                            <td>45</td>
+                            <td>75%</td>
+                            <td class="actionsCourse">
+
+                                <button class="action-btn" id="editLesson"><i
+                                        class="fa-solid fa-pen-to-square"></i></button>
+                                <button class="btn-delete" id="deleteLesson"><i class="fa-solid fa-trash"></i></button>
+                                <!-- <button class="courseDetails"><i class="fa-solid fa-list"></i></button> -->
+                            </td>
+                        </tr>
+
+
+                    </tbody>
+                </table>
+
+
+
+
+                <!-- Pagination -->
+                <div class="pagination-container" id="pagination-container">
+                    <div>Showing 1 to 3 of 50 entries</div>
+
+                    <div class="btn-select-page">
+                        <button id="btnPrev">Previous</button>
+                        <div class="btnPages"></div>
+                        <button id="btnNext">Next</button>
+                    </div>
+                </div>
+
+
+
+                <!-- chi tiết thêm dữ liệu bài họchọc -->
+                <div class="overlayTotalAddLesson">
+                    <div class="totalAddLesson" id="totalAddLesson">
+                        <h2>Dữ liệu bài học</h2>
+                        <form action="">
+                            <div class="formGroup">
+                                <label for="lessonName">Tên bài học:</label>
+                                <input type="text" name="lessonName" id="lessonName" required
+                                    placeholder="Ví dụ: Bài 1 - Bảng chữ cái Hiragana">
+                            </div>
+                            <div class="formGroup">
+                                <label for="totalMinutes">Tổng số phút: </label>
+                                <input type="number" name="totalMinutes" id="totalMinutes" required
+                                    placeholder="Ví dụ: 30 (phút)">
+                            </div>
+
+                            <div class="tableDataLesson">
+
+                                <div class="tableData">
+                                    <!-- Fieldset cho Video -->
+                                    <fieldset id="videoDetailsFieldset" class="fieldset-content-type">
+                                        <legend>Chi tiết Video</legend>
+                                        <div class="form-group">
+                                            <label for="videoUrl">URL Video (YouTube, Vimeo,...):</label>
+                                            <input type="url" id="videoUrl" name="videoUrl"
+                                                placeholder="https://www.youtube.com/watch?v=...">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="descripVideo">Mô tả video</label>
+                                            <input type="text" id="descripVideo" name="descripVideo" placeholder="...">
+                                        </div>
+                                    </fieldset>
+                                </div>
+                                <div class="tableData">
+                                    <!-- Fieldset cho Flash Card (Tạm thời đơn giản) -->
+                                    <fieldset id="flashcardDetailsFieldset" class="fieldset-content-type">
+                                        <legend>Chi tiết Flash Card</legend>
+                                        <p><em>Phần nhập chi tiết cho Flash Card sẽ được phát triển sau. Hiện tại,
+                                                chỉ cần chọn
+                                                loại
+                                                là đủ.</em></p>
+                                        <!-- Có thể thêm input mô tả chung cho bộ flashcard nếu muốn -->
+                                        <div class="form-group">
+                                            <label for="descriptionCardLesson">Mô tả flashCard</label>
+                                            <input type="text" id="descriptionCardLesson" name="descriptionCardLesson"
+                                                placeholder="...">
+                                        </div>
+                                        <hr style="margin: 20px 0;">
+                                        <button onclick="openLessonDetail(1)" type="button" id="detailBtn"
+                                            class="btn btn-secondary">
+                                            <i class="fas fa-plus"></i> Chi tiết
+                                        </button>
+                                    </fieldset>
+                                </div>
+
+
+                                <div class="tableData">
+                                    <!-- Fieldset cho Quiz (Test) -->
+                                    <fieldset id="testDetailsFieldset" class="fieldset-content-type">
+                                        <legend>Chi tiết Bài kiểm tra (Quiz)</legend>
+                                        <div class="form-group">
+                                            <label for="quizName">Tên Quiz (mặc định là tên bài học nếu bỏ
+                                                trống):</label>
+                                            <input type="text" id="quizName" name="quizName"
+                                                placeholder="Ví dụ: Kiểm tra từ vựng bài 1">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="descriptionTestLesson">Mô tả bài test</label>
+                                            <input type="text" id="descriptionTestLesson" name="descriptionTestLesson"
+                                                placeholder="...">
+                                        </div>
+                                        <hr style="margin: 20px 0;">
+                                        <button type="button" id="addQuestionBtn" class="btn btn-secondary">
+                                            <i class="fas fa-plus"></i> Thêm câu hỏi
+                                        </button>
+                                    </fieldset>
+                                </div>
+                                <div class="tableData">
+                                    <!-- Fieldset cho Tài liệu PDF -->
+                                    <fieldset id="pdfDetailsFieldset" class="fieldset-content-type">
+                                        <legend>Slide / PDF</legend>
+                                        <div class="form-group">
+                                            <label for="documentFile">Link nhúng src Slide / PDF:</label>
+                                            <input type="text" id="documentFile" name="documentFile"
+                                                placeholder="src=https://drive.google.com/...">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="descriptionSlideLesson">Mô tả slide</label>
+                                            <input type="text" id="descriptionSlideLesson" name="descriptionSlideLesson"
+                                                placeholder="...">
+                                        </div>
+                                    </fieldset>
+                                </div>
+
+
+
+
+                                <div class="tableData">
+                                    <!-- Fieldset cho Nội dung Văn bản (Text) -->
+                                    <fieldset id="textDetailsFieldset" class="fieldset-content-type">
+                                        <legend>Nội dung tài liệu</legend>
+                                        <div class="form-group">
+                                            <label for="descriptionTextLesson">Mô tả phần tài liệu</label>
+                                            <input type="text" id="descriptionTextLesson" name="descriptionTextLesson"
+                                                placeholder="...">
+                                        </div>
+
+                                        <div class="form-group">
+                                            <label for="readingContent">Nội dung:</label>
+                                            <!-- <input type="text" id="readingContent" name="readingContent"
+                                                placeholder="Nhập nội dung văn bản..."> -->
+                                        </div>
+                                        <hr style="margin: 20px 0;">
+                                        <button type="button" id="addContentText" class="btn btn-secondary">
+                                            <i class="fas fa-plus"></i> Chi tiết nội dung 
+                                        </button>
+                                    </fieldset>
+                                </div>
+
+
+                                <div class="tableData">
+                                    <!-- Fieldset cho Audio / Script -->
+                                    <fieldset id="audioDetailsFieldset" class="fieldset-content-type">
+                                        <legend>Chi tiết Audio / Script</legend>
+                                        <div class="form-group">
+                                            <label for="nameAudioLesson">Nhập tên bài nghe:</label>
+                                            <input type="text" id="nameAudioLesson" name="nameAudioLesson"
+                                                placeholder="Nhập tên bài học...">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="descriptionAudioLesson">Mô tả phần audio</label>
+                                            <input type="text" id="descriptionAudioLesson" name="descriptionAudioLesson"
+                                                placeholder="...">
+                                        </div>
+                                        <hr style="margin: 20px 0;">
+                                        <button type="button" id="addQuestionBtnAudio" class="btn btn-secondary">
+                                            <i class="fas fa-plus"></i> Thêm câu hỏi
+                                        </button>
+                                    </fieldset>
+                                </div>
+
+
+                            </div>
+                            <button type=""> Hủy</button>
+                            <button type="submit" class="btn-submit"><i class="fas fa-save"></i> Lưu Bài học</button>
+
+                        </form>
+                    </div>
+                </div>
+
+
+                <!-- Trong overlayTotalAddQuestion -->
+                <div class="overlayTotalAddQuestion">
+                    <div class="totalAddQuestion">
+                        <h2>Danh sách câu hỏi</h2>
+                        <div class="addQuestion">
+                            <div class="question-item">
+                                <h2>Câu hỏi 1</h2>
+                                <div class="deleteQuestion" id="deleteQuestion"><i class="fa-solid fa-trash"></i></div>
+                            </div>
+                            <div class="contentQuestion">
+                                <label for="contentQuestion1">Nội dung câu hỏi:</label>
+                                <input type="text" id="contentQuestion1" name="contentQuestion1"
+                                    placeholder="Nhập nội dung câu hỏi..." class="contentQuestionInput">
+                                <label for="audioQuestion1">URL audio câu hỏi:</label>
+                                <input type="text" id="audioQuestion1" name="audioQuestion1"
+                                    placeholder="https://res.cloudinary.com/...">
+                            </div>
+                            <div class="answerQuestion">
+                                <div class="answerQuestion1">
+                                    <input type="text" id="answer11" name="answer11" placeholder="Nhập đáp án 1..."
+                                        class="answer">
+                                    <label for="correctAnswer11" class="correctAnswer1">Đúng: </label>
+                                    <input type="radio" id="correctAnswer11" name="correctAnswer1" value="answer1">
+                                    <div class="deleteAnswer"><i class="fa-solid fa-delete-left"></i></div>
+                                </div>
+                                <div class="answerQuestion1">
+                                    <input type="text" id="answer21" name="answer21" placeholder="Nhập đáp án 2..."
+                                        class="answer">
+                                    <label for="correctAnswer21" class="correctAnswer2">Đúng: </label>
+                                    <input type="radio" id="correctAnswer21" name="correctAnswer1" value="answer2">
+                                    <div class="deleteAnswer"><i class="fa-solid fa-delete-left"></i></div>
+                                </div>
+                                <div class="answerQuestion1">
+                                    <input type="text" id="answer31" name="answer31" placeholder="Nhập đáp án 3..."
+                                        class="answer">
+                                    <label for="correctAnswer31" class="correctAnswer3">Đúng: </label>
+                                    <input type="radio" id="correctAnswer31" name="correctAnswer1" value="answer3">
+                                    <div class="deleteAnswer"><i class="fa-solid fa-delete-left"></i></div>
+                                </div>
+                                <div class="answerQuestion1">
+                                    <input type="text" id="answer41" name="answer41" placeholder="Nhập đáp án 4..."
+                                        class="answer">
+                                    <label for="correctAnswer41" class="correctAnswer4">Đúng: </label>
+                                    <input type="radio" id="correctAnswer41" name="correctAnswer1" value="answer4">
+                                    <div class="deleteAnswer"><i class="fa-solid fa-delete-left"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="addQuestion2">
+                            <div>
+                                <button class="functionAddQuestion" id="cancelAddQuestion">Hủy</button>
+                                <button class="functionAddQuestion" id="addFunctionAddQuestion">Thêm câu hỏi</button>
+                            </div>
+                            <button class="functionAddQuestion" id="saveAddQuestion">Lưu</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Trong overlayAddQuestionAudio -->
+                <div class="overlayAddQuestionAudio">
+                    <div class="totalAddQuestionAudio">
+                        <h2>Danh sách câu hỏi</h2>
+                        <div class="addQuestionAudio">
+                            <div class="question-item-audio">
+                                <h2>Câu hỏi 1</h2>
+                                <div class="deleteQuestionAudio" id="deleteQuestionAudio"><i
+                                        class="fa-solid fa-trash"></i></div>
+                            </div>
+                            <div class="contentQuestionAudio">
+                                <label for="audioQuestion1">URL audio câu hỏi:</label>
+                                <input type="text" id="audioQuestion1" name="audioQuestion1"
+                                    placeholder="https://res.cloudinary.com/...">
+                                <label for="firstClause1">Vế đầu câu hỏi:</label>
+                                <input type="text" id="firstClause1" name="firstClause1"
+                                    placeholder="Nhập vế đầu câu hỏi...">
+                                <label for="latter1">Vế sau câu hỏi:</label>
+                                <input type="text" id="latter1" name="latter1" placeholder="Nhập vế sau câu hỏi...">
+                                <label for="answerQuestionAudio1">Đáp án câu hỏi:</label>
+                                <input type="text" id="answerQuestionAudio1" name="answerQuestionAudio1"
+                                    placeholder="Nhập đáp án...">
+                            </div>
+                        </div>
+                        <div class="addQuestion2">
+                            <div>
+                                <button class="functionAddQuestion" id="cancelAddQuestionAudio">Hủy</button>
+                                <button class="functionAddQuestion" id="addFunctionAddQuestionAudio">Thêm câu
+                                    hỏi</button>
+                            </div>
+                            <button class="functionAddQuestion" id="saveAddQuestionAudio">Lưu</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="overlayContentText">
+                    <div class="totalAddContentText">
+                        <div id="editor">
+                            <p>Nội dung ban đầu. <strong>Thử định dạng</strong> hoặc dán nội dung!</p>
+                        </div>
+                        <button id="cancelContentText">Hủy</button>
+                        <button id="saveContentText">Lưu Nội Dung</button>
+                    </div>
+                </div>
+
+
+                <div>
+                    <!-- Overlay -->
+                    <div id="overlay">
+                        <!-- Menu -->
+                        <div id="menuCard">
+                            <button id="back_Btn" class="backBtn"
+                                style="margin-bottom: 20px; background-color: #6b7280;">🔙 Quay lại
+                            </button>
+                            <h1>FlashCard</h1>
+                            <button class="menu-btn vocab-btn" id="openVocabBtn">📘 Từ vựng</button>
+                            <button class="menu-btn match-btn">🧩 Trò chơi ghép từ</button>
+                            <button class="menu-btn quiz-btn">❓ Trả lời câu hỏi</button>
+                        </div>
+
+                        <!-- Quản lý từ vựng -->
+                        <div id="vocabManager">
+                            <button id="backBtn" class="backBtn"
+                                style="margin-bottom: 20px; background-color: #6b7280;">🔙 Quay lại
+                            </button>
+                            <h3>Quản lý Từ vựng</h3>
+                            <input type="text" id="jpWord" placeholder="Từ tiếng Nhật">
+                            <input type="text" id="vnMeaning" placeholder="Nghĩa tiếng Việt">
+                            <button id="addBtn" onclick="addOrUpdateVocabToLesson()">Thêm từ</button>
+                            <div id="vocabList"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <script src="../js/utils.js"></script>
+    <script src="../js/courseDetailManagement.js"></script>
+    <!-- <script src="../../flow4/js/courseManagement.js"></script> -->
+    <!-- <script src="../../flow4/js/student.js"></script> -->
+</body>
+
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiragana</title>
+    <link rel="stylesheet" href="../../flow2/css/hiragana.css">
+    <link rel="stylesheet" href="../../flow2/css/nav-click-video.css">
+    <link rel="stylesheet" href="../../flow1/css_flow1/nav.css">
+    <link rel="stylesheet" href="../../flow1/css_flow1/footer.css">
+    <link rel="stylesheet" href="../../flow4/css/login-logout.css">
+    <style>
+        .menu-button.active {
+            border: 1px solid #f26522;
+            background-color: white;
+            color: #f26522;
+        }
+    </style>
+</head>
+
+<body>
+    <nav id="nav">
+        <div class="head-1">
+            <img src="../../flow1/assets_flow1/images/logoMankai.png" alt="">
+        </div>
+        <div class="head-2">
+            <div class="head-child-1">
+                <a href="#">Thi thử mỗi ngày</a>
+                <a href="#">Chủ đề</a>
+                <select name="" id="">
+                    <option value="">Học tập</option>
+                </select>
+            </div>
+            <div class="head-child-2">
+
+                <div class="login-container">
+                    <div id="login">Đăng nhập</div>
+                    <div id="loginMenu" class="login-menu">
+                        <a href="../../flow4/html/login-students.html">Login Students</a>
+                        <a href="../../flow4/html/login-admin.html">Login Admin</a>
+                    </div>
+                </div>
+
+                <div class="avatar-container">
+                    <img src="../../flow1/assets_flow1/images/Avatar.png" alt="Avatar" id="avatarImage">
+                    <div id="avatarMenu" class="avatar-menu">
+                        <a href="../../flow4/html/dashboard.html" id="adminLink">Quản lý admin</a>
+                        <a href="#" id="infoLink">Thông tin cá nhân</a>
+                        <a href="../../flow4/html/login-students.html" id="logout">Đăng xuất</a>
+                    </div>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </nav>
+    <div id="container">
+        <!-- Bên trái -->
+        <div id="nav-hiragana"></div>
+        <!-- Bên phải -->
+        <div class="container-hiragana">
+            <div>
+                <div class="container-nav-click-video">
+                    <div class="container-titlte">
+                        <div class="icon"><img src="/flow2/asset/play-circle.png" alt=""></div>
+                        <div>
+                            <h2>Video bài giảng</h2>
+                            <p>Khám phá các khóa học Tiếng Nhật đa cấp độ, từ cơ bản đến nâng cao</p>
+                        </div>
+                    </div>
+                    <button><img src="/flow2/asset/Button-nav-hiragana.png" alt=""></button>
+                </div>
+            </div>
+
+            <div class="container-content">
+                <!-- phần menu -->
+                <div class="title">
+                    <h3>Hiragana</h3>
+                    <div class="menu-content">
+                        <button onclick="showContent('bang-chu-cai', this)">Bảng chữ cái</button>
+                        <button onclick="showContent('bien-am', this)">Biến âm</button>
+                        <button onclick="showContent('am-ghep', this)">Âm ghép</button>
+                        <button onclick="showContent('truong-am', this)">Trường Âm</button>
+                        <button onclick="showContent('am-ngat', this)">Âm ngắt</button>
+                    </div>
+                    <!-- Noi dung -->
+                    <div id="content-area">
+                        <div id="bang-chu-cai" class="content" style="display:none;">
+                            <!-- thêm nội dung -->
+                        </div>
+                        <div id="bien-am" class="content" style="display:none;">
+                            <!-- thêm nội dung -->
+                        </div>
+                        <div id="am-ghep" class="content" style="display:none;">
+                            <!-- thêm nội dung -->
+                        </div>
+
+                        <div id="truong-am" class="content" style="display:none;">
+                            <!-- Thêm ở đây -->
+                        </div>
+
+                        <div id="am-ngat" class="content" style="display:none;">
+                            <!-- Thêm ở đây -->
+                        </div>
+                        <!-- hiển thị khi mở trang -->
+
+                        <!-- Popup -->
+                        <div class="popup-overlay" id="popupOverlay" style="display: none;">
+                            <div class="topup-tu-vung" onclick="handleClick()">
+                                <div class="container-topup" id="container-topup">
+                                    <div class="child01">
+                                        <img src="../../flow2/asset/Popup-tu-vung.png" alt="">
+                                    </div>
+                                    <div class="child02">
+                                        <p>a</p>
+                                        <div class="voice-load">
+                                            <img src="../../flow2/asset/load.png" alt="load">
+                                            <img src="../../flow2/asset/voice.png" alt="voice" onclick="voice('あ')">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    </div>
+    <script src="../../flow5/js_flow5/nav.js"></script>
+    <script src="../../flow1/js_flow1/utils.js"></script>
+    <script src="../../flow2/js/hiragana.js"></script>
+</body>
+
+</html>

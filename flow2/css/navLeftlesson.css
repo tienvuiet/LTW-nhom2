@@ -1,0 +1,130 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  color: rgb(61, 61, 61);
+}
+
+a {
+  text-decoration: none;
+}
+
+input:focus {
+  outline: none;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+.totalLeft {
+  width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 16px;
+  border-right: 1px solid rgb(224, 224, 224);
+  background-color: rgb(255, 255, 255);
+  height: 100%;
+}
+
+.totalLeft2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.totalLeft_title {
+  background-color: rgb(243, 113, 66);
+  border-radius: 8px 8px 0px 0px;
+  padding: 16px;
+  width: 268px;
+}
+
+.totalLeft_title2 img {
+  padding-bottom: 2px;
+}
+
+.totalLeft_title2 p:nth-child(1) {
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  margin-bottom: 8px;
+}
+
+.totalLeft_title2 p:nth-child(2) {
+  font-size: 14px;
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+}
+
+
+.video {
+  display: flex;
+  width: 268px;
+  justify-content: space-between;
+  padding: 12px 13px;
+  margin-top: 16px;
+  border-radius: 8px;
+  border: none;
+  /* border: 1px solid rgb(243, 113, 66); */
+  background-color: #FAFAFA;
+  position: relative;
+}
+button p{
+  transition: transform 0.3s ease;
+}
+button:hover {
+  background-color: #FFE6E6;
+}
+button:hover p{
+  color: #F37142;
+  transform: scale(1.1);
+}
+
+.completeVideo {
+  position: absolute;
+  top: 15px;
+  right: 13px;
+  display: none;
+}
+
+.video1 {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.video1 p {
+  font-weight: 500;
+}
+
+/* vòng tròn tiến độ */
+.video2 {
+  display: flex;
+  align-items: center;
+}
+
+.circle {
+  width: 15.67px;
+  height: 15.67px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.outer-border {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: conic-gradient(rgb(255, 69, 0) 0%, rgb(255, 69, 0) 82%, rgb(224, 224, 224) 0%, rgb(224, 224, 224) 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,199 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Đảm bảo header full chiều ngang và các item căn hợp lý */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* trái - phải */
+  align-items: center;
+  padding: 0 250px;
+  height: 80px; /* chỉnh để bằng phần content */
+  background-color: white;
+}
+.main {
+  padding: 30px 0px 0px 20px;
+  display: flex;
+  gap: 10px;
+}
+.nav-left img {
+  height: 40px;
+  vertical-align: middle;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-right a {
+  font-size: 16px;
+  font-weight: 600;
+  font-weight: bolder;
+  text-decoration: none;
+  color: #1d2939;
+}
+select {
+  color: #f37142;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 30px;
+  border: none;
+  padding-right: 8px;
+}
+
+.nav-right img {
+  height: 32px;
+  width: 32px;
+  border-radius: 50%;
+}
+
+/* Đảm bảo icon avatar nằm thẳng hàng với cột thứ 3 */
+.avatar {
+  margin-right: 100px; /* Tùy chỉnh chính xác để canh với cột */
+}
+
+/* Breadcrumb và tiêu đề căn theo logo */
+.breadcrumb-section {
+  padding: 0 250px;
+  margin-top: 20px;
+}
+
+.breadcrumb-section h2 {
+  font-size: 24px;
+  color: #1d2939;
+  margin-top: 10px;
+  margin-left: 15px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cột bằng nhau */
+  gap: 20px; /* Khoảng cách giữa các thẻ */
+  padding: 20px;
+  max-width: 1200px; /* Giới hạn tối đa chiều rộng nếu muốn */
+  max-height: 2000px;
+  margin: 0 auto; /* Canh giữa */
+}
+
+.card {
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  padding: 24px;
+  gap: 32px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-bottom: 4px solid grey; /* Viền dưới đậm hơn */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Đổ bóng nhẹ */
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  height: 40px;
+  margin-bottom: 12px;
+}
+
+.card-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.card-desc {
+  font-size: 14px;
+  padding-top: 20px;
+  color: #555;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 cột cho tablet */
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr; /* 1 cột cho điện thoại */
+  }
+}
+
+.footer-box {
+  background: #fff;
+  border-top: 1px solid #ddd;
+  margin-top: 40px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.footer-text {
+  font-size: 14px;
+}
+
+.footer-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid #ff7b54;
+  color: #ff7b54;
+}
+
+.btn-orange {
+  background-color: #ff7b54;
+  color: white;
+}
+.total3 {
+  border: rgb(222, 219, 219) 1px solid;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  max-width: 1380px;
+  margin-left: 8px;
+  margin-right: 10px;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.startUp_text h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.startUp_text p {
+  font-size: 16px;
+  color: #666;
+  max-width: 500px;
+}
+
+.startUp_button {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+}
+
+.startUp_button a img {
+  width: 100px;
+  height: 40px;
+}

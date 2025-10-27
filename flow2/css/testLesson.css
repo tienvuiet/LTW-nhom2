@@ -1,0 +1,242 @@
+
+/* Bài trắc nghiệm */
+
+
+.chooseChoice{
+    width: 800px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 81.02px;
+
+}
+.chooseChoice1{
+    width: 392px;
+    display: flex;
+    flex-direction: row;
+    background-color:#FAFAFA ;
+    padding: 8px;
+    gap: 16px;
+    border-radius: 8px;
+    border: 1px solid #DDDDDD;
+    border-bottom: 5px solid #DDDDDD;
+    cursor: pointer;
+}
+/* .chooseChoice1:focus{
+    border: 1px solid #0BA5EC;
+    border-bottom: 5px solid #0BA5EC;
+} */
+.sentence{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    color: #676767;
+    font-weight: 600px;
+   
+}
+.sentenceContent{
+    display: flex;
+    width: 320px;
+    justify-content: center;
+    align-items: center;
+}
+.sentenceContent p{ 
+    color: #3D3D3D;
+    font-weight: 600px;
+}
+.contentTitleWord{
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+}
+.contentTitleWord2{
+    width: 640px;
+    height: 286.98px;
+    background-color: #D9D9D9;
+}
+
+
+
+
+
+/* Mục tiêu trước khi kiểm tra */
+.checkLine {
+    width: 400px;
+    height: 220px;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px;
+    border-radius: 12px;
+    position: fixed; /* Sử dụng fixed để căn giữa trên toàn trang */
+    top: 50%; /* Căn giữa theo chiều dọc */
+    left: 50%; /* Căn giữa theo chiều ngang */
+    transform: translate(-50%, -50%); /* Điều chỉnh để chính xác giữa */
+    z-index: 1001; /* Đảm bảo checkLine hiển thị trên overlay */
+    display: none; 
+}
+.overlay{
+    /* display: flex; */
+}
+.buttonCheckLine{
+    width: 352px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 32px;
+}
+.buttonCheckLine button{
+    padding: 16px 50.5px;
+    border-radius: 16px;
+    color: #B5B5B5;
+    display: flex;
+    gap: 16px;
+    /* font-size: 16px; */
+    font-weight: 800px;
+    border: 1px solid #B5B5B5;
+    border-bottom: 3.5px  solid #B5B5B5;
+    background-color: #FFFFFF;
+} 
+.buttonCheckLine button:hover{
+    color: #F37142;
+    border: 1px solid #F58D68;
+    border-bottom: 3.5px  solid #F58D68;
+}
+.textAdvice{
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+.textAdvice span{
+    color: #F37142;
+}
+
+/* Phần bài nghe và bài đọc  */
+.listenAndReading{
+    width: 1076px;
+    /* height: 688px; */
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    margin-top: 16px;
+    /* display: none; */
+}
+/* phần bên trái */
+.listenAndReadingLeft{
+    width: 544px;
+    background-color: #FAFAFA;
+    padding: 16px;
+    border-radius: 8px;
+}
+.numberSentenceListenAndReadingLeft{
+    font-size: 14px;
+    color: #676767;
+}
+.numberSentenceListenAndReadingLeft span{
+    font-size: 14px;
+    color: #676767;
+}
+.contentListenAndReadingLeft{
+    color: #3D3D3D;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+.contentListenAndReadingLeft2{
+    margin-top: 16px;
+}
+.speakerToListen{
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+}
+/* Phần bên phải */
+.listenAndReadingRight{
+    width: 544px;
+    background-color: #FAFAFA;
+    padding: 16px;
+    border-radius: 8px;
+}
+.questionListenAndReading0{
+    display: flex;
+    width: 484px;
+    padding: 8px;
+    justify-content: space-between;
+    border: 1px solid  #B5B5B5;
+    border-bottom: 3.5px  solid #B5B5B5;
+    border-radius: 8px;
+}
+.questionListenAndReading0:hover{
+    border: 1px solid  #0BA5EC;
+    border-bottom: 3.5px  solid #0BA5EC;
+}
+.questionListenAndReadin1{
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    border: 1px solid  #B5B5B5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* .questionListenAndReadin1:hover{
+    border: 1px solid  #0BA5EC;
+    border-bottom: 3.5px  solid #0BA5EC;
+} */
+.questionListenAndReadin2{
+    width: 412px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.totalQuestionListenAndReading{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+}
+#questionListenAndReadin1D{
+    margin-bottom: 32px;
+}
+
+/* Phần giải thích đáp án */
+.explain{
+    display: flex;
+    flex-direction: column;
+    width: 1108px;
+    text-align: left;
+    padding: 16px;
+}
+.explainTile{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+/* Thông báo tiến trình bài học */
+/* .completeLesson{
+    display: flex;
+} */
+.transferPost{
+    padding: 12PX 20PX;
+    border-radius: 16px;
+    border: 1px solid #DDDDDD;
+    font-weight: 700;
+    color: #DDDDDD;
+    transition: transform 0.3s ease;
+}
+.transferPost:hover{
+    color: #F37142;
+    border: 1px solid #F37142;
+    border-bottom: 3.5px  solid #F37142;
+}
+.navVideo_right{
+    justify-content: center;
+    align-items: center;
+}

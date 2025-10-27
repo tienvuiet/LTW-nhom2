@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Manage Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@400..700&family=Cedarville+Cursive&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Heebo:wght@100..900&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../flow4/css/calendar-day-student.css">
+    <script src="https://kit.fontawesome.com/9fa2b19335.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <!-- phần nội dung chính -->
+    <div class="container-students">
+        <!-- Phần header -->
+        <div id="header"></div>
+        <!-- Phần content Student -->
+        <div class="container-nav">
+            <nav class="nav-child01">
+                <div>
+                    <h3 style="font-size: 24px;" id="title">Quản lý sinh viên</h3>
+                </div>
+            </nav>
+
+            <!-- Phần tìm kiếm -->
+            <nav class="nav-child02">
+                <!-- Lựa chọn chức năng -->
+                <div class="search-child02">
+                    <select name="" id="select-choice">
+                        <option value="">Lựa chọn của bạn</option>
+                        <option value="Thông tin sinh viên">Thông tin sinh viên</option>
+                        <option value="Điểm danh">Điểm danh</option>
+                        <option value="Bảng điểm">Bảng điểm</option>
+                    </select>
+                </div>
+                <!-- Lọc các khối -->
+                <div class="search-child02">
+                    <select name="" id="input-grade">
+                        <option value="All Grades">Tất cả các khối</option>
+                        <option value="10">Khối 10</option>
+                        <option value="11">Khối 11</option>
+                        <option value="12">Khối 12</option>
+                    </select>
+                </div>
+                <!-- Lọc các lớp -->
+                <div class="search-child02">
+                    <select name="" id="input-section">
+                        <option value="All Sections">Tất cả các Lớp</option>
+                        <option value="A1">A1</option>
+                        <option value="A2">A2</option>
+                        <option value="B1">B1</option>
+                        <option value="B2">B2</option>
+                        <option value="C1">C1</option>
+                        <option value="C2">C2</option>
+                        <option value="D1">D1</option>
+                        <option value="D2">D2</option>
+                    </select>
+                </div>
+            </nav>
+
+            <div class="container-section">
+                <!-- Table for displaying student data -->
+                <table>
+                    <thead>
+                        <tr>
+                            <th>STT</th>
+                            <th>Khối</th>
+                            <th>Lớp</th>
+                            <th>Chi tiết</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tbody">
+                        <!-- thêm ở đây-->
+                    </tbody>
+                </table>
+
+                <!-- Pagination -->
+                <div class="pagination-container" id="pagination-container">
+                    <div class="updateStudent">
+                        <p>Showing 1 to 3 of 50 entries</p>
+                    </div>
+
+                    <div class="btn-select-page">
+                        <button id="btnPrev">Previous</button>
+                        <div class="btnPages"></div>
+                        <button id="btnNext">Next</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../flow4/js/utils.js"></script>
+    <script src="../../flow4/js/calendar-day-student.js"></script>
+</body>
+
+</html>

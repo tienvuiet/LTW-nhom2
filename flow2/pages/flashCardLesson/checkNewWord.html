@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../css/checkNewWord.css">
+</head>
+
+<body>
+    <!-- Phần bên trên -->
+    <nav id="navTopLesson"></nav>
+
+
+    <main>
+        <!-- phần bên trái -->
+        <div id="navLeftLesson"></div>
+        <!-- Phần bên phải -->
+
+
+
+        <div class="total_right">
+            <div class="navVideo">
+                <div class="navVideo_left">
+                    <img src="../../asset/iconPDFtitle.png" alt="">
+                    <div class="navVideo_left_text">
+                        <h3>Tên bài học</h3>
+                        <p>Lật thẻ, ôn bài - vừa vui vừa hiệu quả.</p>
+                    </div>
+                </div>
+                <div class="navVideo_right">
+                    <a href=""><img src="../../asset/Button.png" alt=""></a>
+                    <a href=""><img src="../../asset/Button (1).png" alt=""></a>
+                </div>
+            </div>
+
+            <!-- PHẦN FlashCard -->
+            <div class="flashCard">
+                <img class="background_flashCard" src="../../asset/background_flashCard.jpg" alt="">
+
+                <div class="content-on-image">
+                    <div class="content">
+                        <h1>Kiểm tra</h1>
+                        <div class="progress-container">
+                            <div class="progress-bar" id="progressBar"></div>
+                        </div>
+                    </div>
+
+                    <button class="btn_off" id="submit">
+                        <img src="../../asset/off.png" alt="">
+                    </button>
+                </div>
+
+                <div class="quiz-container">
+                    <div class="quiz-header">
+                        <div id="quizQuestion" class="quiz-question"></div>
+                    </div>
+
+                    <div class="options-grid" id="optionsGrid"></div>
+                </div>
+
+            </div>
+
+
+            <div class="CheckBox" id="CheckBox">
+                <div>
+                    <button class="Back_btn" id="backBtn">
+                        <img src="../../asset/_Button base (1).png" alt="">
+                    </button>
+                </div>
+                <div>
+                    <button class="Check_btn" id="checkBtn">
+                        <img src="../../asset/ButtonCheck.png" alt="">
+                    </button>
+                </div>
+            </div>
+
+            <!-- Khung hiển thị kết quả đúng -->
+            <div id="resultCorrect" class="resultBox correctBox" style="display: none;">
+                <div class="top">
+                    <h6>Giải thích:</h6>
+                    <p><span>私はグエン・タイ・デュイです。</span> 郵政通信技術大学の学生です 私は</p>
+                </div>
+                <div class="bottom">
+                    <div class="content">
+                        <div>
+                            <img src="../../asset/Frame 1000007307.png" alt="">
+                        </div>
+
+                        <div class="text">
+                            <h3>Chính xác! Làm tốt lắm</h3>
+                            <p>Hãy tiếp tục phát huy</p>
+                        </div>
+                    </div>
+                    <div class="nextBtn">
+                        <button class="nextBtn" id="nextBtnCorrect"><img src="../../asset/tiepTuc.png" alt=""></button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Khung hiển thị kết quả sai -->
+            <div id="resultWrong" class="resultBox wrongBox" style="display: none;">
+                <div class="top">
+                    <h6>Giải thích:</h6>
+                    <p><span>私はグエン・タイ・デュイです。</span> 郵政通信技術大学の学生です 私は</p>
+                </div>
+
+                <div class="bottom">
+                    <div class="content">
+                        <div>
+                            <img src="../../asset/Frame 1000007307 (1).png" alt="">
+                        </div>
+                        <div class="text">
+                            <h3>Chưa chính xác!</h3>
+                            <p>Hãy tiếp tục phát huy</p>
+                        </div>
+                    </div>
+
+                    <div class="nextBtn">
+                        <button class="nextBtn" id="nextBtnWrong"><img src="../../asset/tiepTucDo.png" alt=""></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        </div>
+
+    </main>
+    <div class="overlay-finish">
+        <div class="overlay-content">
+            <div>
+                <img src="../../asset/Frame 1000007264.png" alt="">
+            </div>
+            <div class="overlay-title">Hoàn thành bài học!</div>
+            <div class="progress-summary">
+                <div class="Scored">
+                    <div class="progress-label">Điểm số</div>
+                    <div class="progress-count" id="ScoredCount">0</div>
+                </div>
+                <div class="Exp">
+                    <div class="progress-label">Điểm KN</div>
+                    <div class="progress-count">
+                        <img src="../../asset/Object 1.png" alt="">
+                        <p id="ExpCount">0</p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="overlay-buttons">
+            <button class="btn-back" style="border: none; background: none;">
+                <img src="../../asset/QuayVe.png" alt="">
+            </button>
+            <button class="btn-retry" id="resetBtn" style="border: none; background: none;">
+                <img src="../../asset/HocLai.png" alt="">
+            </button>
+        </div>
+    </div>
+
+    <div id="overlay"></div>
+    <script src="../../js/checkNewWord.js"></script>
+</body>
+
+</html>

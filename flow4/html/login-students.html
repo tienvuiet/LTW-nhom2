@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Nhập</title>
+    <link rel="stylesheet" href="../../flow4/css/login-students.css">
+    <script src="https://kit.fontawesome.com/9fa2b19335.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <div class="main-container">
+        <!-- Image Section -->
+        <div class="image-section">
+            <div class="image-container">
+                <!-- Main image with the people -->
+                <img src="../../flow4/asset/backgound-login.png" alt="Mankai Academy Team" class="backgound-img">
+
+                <!-- Overlay with logo and text -->
+                <div class="image-overlay">
+                    <img src="../../flow4/asset/logo_mankai.png" alt="" class="img_logo_mankai">
+                    <div class="overlay-text">
+                        <img src="../../flow4/asset/Mankai Academy.png" alt="">
+                        <h1>Kaiwa siêu tốc,<br>phản xạ thần tốc</h1>
+                    </div>
+
+                    <img class="logo" src="../../flow4/asset/bgr_login_peopel.png" alt="Mankai">
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Form Section -->
+        <div class="login-section">
+            <!-- Phần login -->
+            <div class="login-container" id="loginPage">
+                <div class="login-header">
+                    <h1>Đăng nhập</h1>
+                    <p>Sử dụng tài khoản được cấp để đăng nhập vào hệ thống</p>
+                </div>
+
+                <form method="post">
+                    <div class="input-group">
+                        <label for="username">Email hoặc tên đăng nhập</label>
+                        <div class="input-field">
+                            <input type="text" id="username" placeholder="Nhập tên đăng nhập">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">Mật khẩu</label>
+                        <div class="input-field">
+                            <input type="password" id="password-login" placeholder="Nhập mật khẩu">
+
+                            <button type="button" id="toggle-password">
+                                <i class="fa-solid fa-eye" id="icon-eye1"></i>
+                                <i class="fa-solid fa-eye-slash" id="icon-eye2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                <button class="forgot-password" id="btnForgotPassword">Quên mật khẩu?</button>
+                <div class="remember-me">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Lưu thông tin đăng nhập</label>
+                </div>
+
+                <button class="login-button" id="btnLogin">Đăng nhập</button>
+            </div>
+
+            <!-- Phần quên mật khẩu -->
+            <div class="login-container" id="forgetPasswordPage">
+                <div class="login-header">
+                    <h1 style="text-align: center;">Quên mật khẩu</h1>
+                </div>
+
+                <form method="post">
+                    <div class="input-group">
+                        <label for="username">Email hoặc tên đăng nhập</label>
+                        <div class="input-field">
+                            <input type="text" id="usernameForgot" placeholder="Nhập tên đăng nhập">
+                        </div>
+                    </div>
+                </form>
+                <div class="remember-me">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Lưu thông tin đăng nhập</label>
+                </div>
+
+                <button class="login-button" id="btnForgotLogin">Lấy lại mật khẩu</button>
+
+                <button class="forgot-password" id="btnBackToLogin" style="text-align: center;">Quay lại đăng
+                    nhập</button>
+            </div>
+
+        </div>
+    </div>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <script src="../../flow4/js/login.js"></script>
+</body>
+
+</html>

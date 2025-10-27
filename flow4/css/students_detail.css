@@ -1,0 +1,330 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+    color: rgb(20, 20, 20);
+}
+
+body {
+    background-color: #f9fafb;
+}
+
+.container-students {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.container-content {
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+}
+
+#header {
+    width: 15%;
+}
+
+.container-nav {
+    margin: 32px 32px 32px 0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container-nav .nav-child01 {
+    display: flex;
+    border: 1px solid #4f4f4f;
+    border-radius: 7px;
+    align-items: center;
+    padding: 12px;
+    width: 256px;
+    background-color: #ffffff;
+}
+
+input {
+    border: none;
+    border-radius: 7px;
+    outline: none;
+    margin-left: 10px;
+    height: 100%;
+    width: 100%;
+}
+
+.container-nav .nav-child02 {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.container-nav .nav-child02 button {
+    border: none;
+    background-color: #ffffff;
+}
+
+.container-nav .nav-child02 i {
+    color: #4b5563;
+    font-size: 20px;
+}
+
+.container-nav .nav-child02 img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* Phần section */
+.student-detail-section {
+    display: flex;
+    flex-direction: column;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-right: 24px;
+}
+
+section img {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+}
+
+.section-child01 {
+    display: flex;
+    gap: 24px;
+    padding: 25px;
+    width: 100%;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 2px 2px 10px 3px #eeeeee;
+
+}
+
+/* Phần info  */
+.section-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section-class {
+    display: flex;
+    gap: 15px;
+}
+
+/* Phần thông tin lớp học */
+.class-child01 {
+    padding: 4px 10px;
+    border-radius: 9999px;
+    background-color: #dbeafe;
+    color: #2170f0;
+}
+
+.class-child02 {
+    padding: 4px 10px;
+    border-radius: 9999px;
+    background-color: #d1fae5;
+    color: #129c71;
+}
+
+/* Phần section-child02 */
+.section-child02 {
+    display: flex;
+    gap: 24px;
+}
+
+.container-box-students {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    box-shadow: 2px 2px 10px 3px #eeeeee;
+    border-radius: 12px;
+    padding: 24px;
+    width: 100%;
+}
+
+.child01-box {
+    line-height: 35px;
+}
+
+.child01-box h2 {
+    color: #1F2937;
+}
+
+.overview {
+    color: #6B7280;
+}
+
+.parameter {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 14px;
+}
+
+
+.parameter2 {
+    color: #6B7280;
+}
+
+.parameter3 {
+    color: #3B82F6;
+}
+
+.parameter i,
+.parameter span {
+    color: #2ec291;
+}
+
+/* Màu icon */
+#overview1 {
+    color: #3b82f6;
+    font-size: 18px;
+}
+
+#overview2 {
+    color: #f59e0b;
+    font-size: 18px;
+}
+
+#overview3 {
+    color: #8b5cf6;
+    font-size: 18px;
+}
+
+#overview4 {
+    color: #f97316;
+    font-size: 18px;
+}
+
+/* Phần  section-child03 */
+.section-child03 {
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+}
+
+.content-section-3 {
+    width: 50%;
+    background-color: white;
+    box-shadow: 2px 2px 10px 3px #eeeeee;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.container-ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.container-ul .content-li {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px;
+    background-color: #f9fafb;
+    border-radius: 8px;
+}
+
+.content-title {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.container-ul li div {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+/* Color icon */
+#icon-li-1 {
+    color: #8b5cf6;
+}
+
+#icon-li-2 {
+    color: #3b82f6;
+}
+
+#icon-li-3 {
+    color: #10b981;
+}
+
+#icon-li-4 {
+    color: #ef4444;
+}
+
+/* Phần thông tin bên phải */
+.content-li-right {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    color: #444b54;
+    margin-bottom: 6px;
+}
+
+#progress-bar1 {
+    width: 100%;
+    height: 12px;
+    background-color: #d6f5e1;
+    /* Màu nền nhạt */
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-fill1 {
+    width: 95%;
+    /* Thay đổi bằng JS nếu cần */
+    height: 100%;
+    background-color: #14c88a;
+    /* Màu xanh đậm */
+    border-radius: 999px;
+    transition: width 0.3s ease;
+}
+
+.student-id {
+    display: flex;
+    gap: 8px;
+}
+
+#progress-bar2 {
+    width: 100%;
+    height: 12px;
+    background-color: #fee2e2;
+    /* Màu nền nhạt */
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-fill2 {
+    width: 3%;
+    /* Thay đổi bằng JS nếu cần */
+    height: 100%;
+    background-color: #ef4444;
+    /* Màu xanh đậm */
+    border-radius: 999px;
+    transition: width 0.3s ease;
+}
+
+#progress-bar3 {
+    width: 100%;
+    height: 12px;
+    background-color: #fef3c7;
+    /* Màu nền nhạt */
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-fill3 {
+    width: 2%;
+    /* Thay đổi bằng JS nếu cần */
+    height: 100%;
+    background-color: #f59e0b;
+    /* Màu xanh đậm */
+    border-radius: 999px;
+    transition: width 0.3s ease;
+}

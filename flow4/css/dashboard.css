@@ -1,0 +1,373 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+    color: rgb(20, 20, 20);
+}
+
+body {
+    background-color: #f9fafb;
+}
+
+.container-students {
+    display: flex;
+    justify-content: space-between;
+    padding: 32px;
+}
+
+#header {
+    width: 15%;
+}
+
+.content-students {
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Phần nav 1*/
+.nav-students01 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-child02 {
+    display: flex;
+    gap: 16px;
+}
+
+.nav-child02 button {
+    border: none;
+    width: 40px;
+    height: 40px;
+    background-color: #f9fafb;
+}
+
+.nav-child02 img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-color: #f9fafb;
+}
+
+/* Phần nav 2 */
+.nav-students02 {
+    margin-top: 20px;
+    display: flex;
+    gap: 24px;
+}
+
+.container-box-students {
+    display: flex;
+    background-color: white;
+    width: calc(33.33% - 12px);
+    height: 200px;
+    justify-content: center;
+    padding: 30px 20px;
+    border-radius: 12px;
+    gap: 20px;
+    box-shadow: 2px 2px 10px 3px #eeeeee;
+}
+
+.child01-box {
+    display: flex;
+    flex-direction: column;
+    line-height: 45px;
+}
+
+.child01-box h3 {
+    margin-top: 10px;
+    font-size: 25px;
+}
+
+.child01-box .parameter i,
+.child01-box .parameter span {
+    font-size: 14px;
+    color: #10B981;
+}
+
+.child01-box .overview {
+    padding: 10px;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-box-students div:nth-of-type(2) {
+    font-weight: 500;
+}
+
+/* Phần trường thông tin hiển thị tổng quan */
+#overview1 {
+    background-color: #dbeafe;
+}
+
+#overview1 i {
+    color: #2563eb;
+}
+
+#overview2 {
+    background-color: #ede9fe;
+}
+
+#overview2 i {
+    color: #7c3aed;
+}
+
+#overview3 {
+    background-color: #fef3c7;
+}
+
+#overview3 i {
+    color: #d97706;
+}
+
+#overview4 {
+    background-color: #d1fae5;
+}
+
+.child01-box #overview4 i {
+    color: #059669;
+}
+
+/* Phần section */
+section {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+/* Phần section left */
+.container-section {
+    padding: 24px;
+    background-color: white;
+    border-radius: 12px;
+    width: 50%;
+    box-shadow: 2px 2px 10px 3px #eeeeee;
+}
+
+.container-section img {
+    width: 50px;
+    object-fit: cover;
+    height: 50px;
+    border-radius: 50%;
+}
+
+/* Phần section info */
+.section-info {
+    padding: 10px 20px 10px 0px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.section-info div div {
+    font-size: 14px;
+}
+
+.section-info h4 {
+    font-weight: 500;
+}
+
+/* Phần section right */
+.section-info div:nth-of-type(1) {
+    padding-right: 20px;
+}
+
+.section-info p:nth-of-type(1) {
+    font-weight: bold;
+}
+
+.section-info p:nth-of-type(2) {
+    font-size: 14px;
+}
+
+.schedule {
+    padding: 10px;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.schedule h4 {
+    font-size: 500;
+}
+
+
+/* Phan footer */
+
+.container-footer {
+    background-color: white;
+    border-radius: 12px;
+    width: 100%;
+    box-shadow: 2px 2px 10px 3px #eeeeee;
+}
+
+.container-footer img {
+    width: 50px;
+    object-fit: cover;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.footer-name {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+}
+
+thead {
+    background-color: #f2f2f2;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 500;
+    color: #666;
+    font-weight: bold;
+}
+
+th:nth-child(1) {
+    width: 4%;
+}
+
+th:nth-child(2) {
+    width: 34%;
+}
+
+th:nth-child(3) {
+    width: 14%;
+}
+
+th:nth-child(4) {
+    width: 14%;
+}
+
+th:nth-child(5) {
+    width: 17%;
+}
+
+th:nth-child(6) {
+    width: 17%;
+}
+
+
+td {
+    padding: 20px 15px;
+    border-bottom: 1px solid #ddd;
+    font-weight: 500;
+}
+
+td:nth-of-type(1) {
+    text-align: center;
+}
+
+tbody tr:hover {
+    background-color: #f5f5f5;
+    align-self: start;
+}
+
+#pagination-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 20px 20px 20px;
+}
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btnPages {
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: 0.3s ease;
+}
+
+.btn-select-page button {
+    padding: 10px 15px;
+    margin-left: 10px;
+    transition: 0.3s ease;
+    border-radius: 4px;
+}
+
+.btn-select-page button:not(:disabled):hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+
+.action-btn {
+    padding: 5px 10px;
+    background-color: #f9fafb;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.action-btn i {
+    color: #2563eb;
+}
+
+.btn-delete {
+    padding: 5px 10px;
+    background-color: #f9fafb;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-delete i {
+    color: red;
+}
+
+td .td-active {
+    background-color: #d1fae5;
+    border-radius: 9999px;
+    width: 45%;
+    text-align: center;
+    color: #065f46;
+    font-weight: 600;
+}
+
+.active {
+    background-color: #2563eb;
+    color: white;
+}
+td .td-leave {
+    background-color: #fef3c7;
+    border-radius: 9999px;
+    width: 45%;
+    text-align: center;
+    color: #b45309;
+    font-weight: 600;
+}
+
+td a {
+    text-decoration: none;
+    color: #4077ee;
+}
+
+tr:hover .action-btn,
+tr:hover .btn-delete {
+    background-color: #f5f5f5;
+}

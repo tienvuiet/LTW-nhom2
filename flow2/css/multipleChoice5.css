@@ -1,0 +1,27 @@
+.lineChoice5{
+    width: 631px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.lineChoice5 p:nth-child(1){
+    font-size: 20px;
+    font-weight: 700;
+}
+.toltalLineChoice5{
+    display: flex;
+    justify-content: left;
+    margin-top: 10px;
+    width: 1102px;
+}
+.submitChoice5{
+    font-size: 16px;
+    font-weight: 700;
+    padding: 12px 20px;
+    width: 102px;
+    border-radius: 16px;
+    color: #F37142;
+    border: 1px solid #F37142;
+    border-bottom: 3px solid #F37142;
+    background-color: white;
+}

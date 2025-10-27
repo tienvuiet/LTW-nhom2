@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Admin</title>
+    <link rel="stylesheet" href="../../flow4/css/login-admin.css">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+
+<body>
+    <div class="container-login-admin">
+        <img src="../../flow4/asset/backgou-login-admin.jpg" alt="backgound-login" id="bgr-img">
+
+        <div class="container-login">
+            <!-- Phần đăng nhập -->
+            <div class="container-input" id="loginPage">
+                <div class="title">
+                    <h3>Welcome back</h3>
+                    <span>Please enter your contact details to connect.</span>
+                </div>
+
+                <div class="form">
+                    <label for="email">Email address</label>
+                    <input type="email" placeholder="name@compagny.com" id="email">
+
+                    <label for="password">Password</label>
+
+                    <div class="input-field">
+                        <input type="password" id="password-login" placeholder="Enter password">
+
+                        <button id="toggle-password">
+                            <i class="fa-solid fa-eye" id="icon-eye1"></i>
+                            <i class="fa-solid fa-eye-slash" id="icon-eye2"></i>
+                        </button>
+                    </div>
+
+                    <div class="save">
+                        <div>
+                            <input type="checkbox"> Remember me
+                        </div>
+                    </div>
+                    <button class="login" id="btnLogin">Log in</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="../../flow4/js/login-admin.js"></script>
+</body>
+
+</html>

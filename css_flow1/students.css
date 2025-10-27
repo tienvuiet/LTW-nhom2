@@ -1,0 +1,378 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+    color: rgb(20, 20, 20);
+}
+
+body {
+    background-color: #f9fafb;
+}
+
+.container-students {
+    display: flex;
+    justify-content: space-between;
+    padding: 32px;
+}
+
+#header {
+    width: 15%;
+}
+
+.container-nav {
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.nav-child01 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.nav-child02 {
+    display: flex;
+    background-color: #ffffff;
+    padding: 16px;
+    border-radius: 8px;
+    gap: 16px;
+}
+
+.search-child01 {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e9eaed;
+    border-radius: 8px;
+    padding: 0px 10px;
+    width: 60%;
+    height: 40px;
+}
+
+.search-child01 input {
+    border: none;
+    outline: none;
+    margin-left: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+input,
+select {
+    padding-left: 7px;
+    height: 40px;
+    border: none;
+}
+
+.search-child02 {
+    align-items: center;
+    border: 1px solid #e9eaed;
+    border-radius: 8px;
+    width: 20%;
+    height: 40px;
+}
+
+.search-child02 select {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    margin-left: 10px;
+}
+
+
+.btn-add-students {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    width: 13%;
+    height: 40px;
+    gap: 8px;
+    border-radius: 8px;
+    border: none;
+    background-color: #2563eb;
+    transition: 0.3s, transform 0.3s ease;
+}
+
+.btn-add-students:hover {
+    background-color: #235edd;
+    transform: scale(1.05);
+}
+
+.btn-add-students i,
+.btn-add-students p {
+    color: #ffffff;
+}
+
+span {
+    color: #6b7280;
+}
+
+/* Phần Section */
+.container-section {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: white;
+    border-radius: 7px;
+}
+
+.container-section img {
+    width: 50px;
+    object-fit: cover;
+    height: 50px;
+    border-radius: 50%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+}
+
+thead {
+    background-color: #f2f2f2;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 500;
+    color: #666;
+    font-weight: bold;
+}
+
+td {
+    padding: 20px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+td:nth-of-type(1) {
+    text-align: center;
+}
+
+tbody tr:hover {
+    background-color: #f5f5f5;
+    align-self: start;
+}
+
+tbody tr td {
+    font-weight: 500;
+
+}
+
+#pagination-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 10px 0;
+}
+
+.btn-select-page {
+    margin-top: 70px;
+    display: flex;
+    justify-content: end;
+}
+
+.btn-select-page button {
+    padding: 10px 15px;
+    margin-left: 10px;
+    transition: 0.3s ease;
+    border-radius: 4px;
+}
+
+.btn-select-page button:hover {
+    background-color: #2563eb;
+    color: white;
+
+}
+
+.action-btn {
+    padding: 5px 10px;
+    background-color: #f9fafb;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+
+
+.action-btn i {
+    color: #2563eb;
+}
+
+
+#btn-action {
+    display: flex;  
+    gap: 10px;
+}   
+#btn-action button:nth-of-type(1) i {
+    color: #2563eb;
+}
+#btn-action button:nth-of-type(2) i {
+    color: red;
+}
+
+
+.btn-delete {
+    padding: 5px 10px;
+    background-color: #f9fafb;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-delete i {
+    color: red;
+}
+
+td .td-active {
+    background-color: #d1fae5;
+    border-radius: 9999px;
+    width: 50%;
+    text-align: center;
+    color: #065f46;
+}
+
+td .td-leave {
+    background-color: #fef3c7;
+    border-radius: 9999px;
+    width: 50%;
+    text-align: center;
+    color: #b45309;
+}
+
+tr:hover .action-btn,
+tr:hover .btn-delete {
+    background-color: #f5f5f5;
+}
+
+.footer-name {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* Phần add Students */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.container-add-students {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 450px;
+    max-width: 90%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 24px;
+}
+
+.container-input {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+label {
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #555;
+    font-size: 14px;
+}
+
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+}
+
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23555' d='M6 9L1 4h10L6 9z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.cancel-btn {
+    background-color: #f1f1f1;
+    color: #555;
+}
+
+.cancel-btn:hover {
+    background-color: #e1e1e1;
+}
+
+.add-btn {
+    background-color: #4a90e2;
+    color: white;
+}
+
+.add-btn:hover {
+    background-color: #3a80d2;
+}
+
+input[type="password"] {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.label-with-info {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.info-icon {
+    color: #888;
+    font-size: 14px;
+    cursor: pointer;
+}

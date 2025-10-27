@@ -1,0 +1,677 @@
+/* Đảm bảo container chính không bị ảnh hưởng bởi overlay */
+.container-students {
+    position: relative;
+}
+
+/* Overlay chung cho các modal */
+.overlayTotalAddLesson,
+.overlayTotalAddQuestion,
+.overlayAddQuestionAudio {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.3s ease;
+}
+
+.overlayTotalAddLesson.active,
+.overlayTotalAddQuestion.active,
+.overlayAddQuestionAudio.active {
+    display: flex;
+    opacity: 1;
+}
+
+/* Kiểu chung cho các modal */
+.totalAddLesson,
+.totalAddQuestion,
+.totalAddQuestionAudio {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 900px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.totalAddLesson h2,
+.totalAddQuestion h2,
+.totalAddQuestionAudio h2 {
+    margin-top: 0;
+    color: #333;
+    font-size: 24px;
+}
+
+.formGroup,
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.formGroup label,
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #555;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea,
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.fieldset-content-type {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.fieldset-content-type legend {
+    font-weight: 500;
+    color: #555;
+}
+
+.totalAddLesson button,
+.totalAddQuestion button,
+.totalAddQuestionAudio button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+    transition: background-color 0.2s ease;
+}
+
+.totalAddLesson button[type="submit"],
+.totalAddQuestion button#saveAddQuestion,
+.totalAddQuestionAudio button#saveAddQuestionAudio {
+    background: #ff6f61;
+    color: #fff;
+}
+
+.totalAddLesson button[type=""],
+.totalAddQuestion button#cancelAddQuestion,
+.totalAddQuestionAudio button#cancelAddQuestionAudio {
+    background: #ddd;
+    color: #333;
+}
+
+.totalAddQuestion button#addFunctionAddQuestion,
+.totalAddQuestionAudio button#addFunctionAddQuestionAudio {
+    background: #2563eb;
+    color: #fff;
+}
+
+.totalAddLesson button:hover,
+.totalAddQuestion button:hover,
+.totalAddQuestionAudio button:hover {
+    opacity: 0.9;
+}
+
+.addQuestionBtn-hidden,
+.addQuestionAudioBtn-hidden {
+    display: none !important;
+}
+
+.tableDataLesson {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tableData {
+    width: 48%;
+    min-width: 300px;
+}
+
+/* Định dạng cho modal câu hỏi văn bản và audio */
+.totalAddQuestion,
+.totalAddQuestionAudio {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Kiểu cho phần nhập câu hỏi (văn bản và audio) */
+.question-item,
+.question-item-audio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.question-item h2,
+.question-item-audio h2 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.deleteQuestion,
+.deleteQuestionAudio {
+    padding: 8px 13px;
+    border-radius: 5px;
+    background-color: #2563eb;
+    cursor: pointer;
+    color: #fff;
+    transition: background-color 0.2s ease;
+}
+
+.deleteQuestion:hover,
+.deleteQuestionAudio:hover {
+    background-color: red;
+}
+
+.contentQuestion,
+.contentQuestionAudio {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.contentQuestionInput,
+.answer,
+.answerAudio,
+.contentQuestionAudio input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.answerQuestion,
+.answerQuestionAudio {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.answerQuestion1,
+.answerQuestion1Audio {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.deleteAnswer,
+.deleteAnswerAudio {
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: #2563eb;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.deleteAnswer:hover,
+.deleteAnswerAudio:hover {
+    background-color: red;
+}
+
+.addQuestion,
+.addQuestionAudio {
+    margin-top: 20px;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.addQuestion2 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    gap: 10px;
+}
+
+.functionAddQuestion {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    text-align: center;
+}
+
+.functionAddQuestion:hover {
+    background-color: #2563eb;
+    color: #fff;
+}
+
+/* Đảm bảo nút trong addQuestion2 được căn chỉnh đều */
+.addQuestion2 div {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+}
+
+.addQuestion2 div button {
+    flex: 1;
+}
+
+
+
+
+/* Nút chi tiết */
+#detailBtn {
+    padding: 10px 15px;
+    background-color: #f1f1f1;
+    color: rgb(20, 20, 20);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+    font-weight: 500;
+
+}
+
+#detailBtn:hover {
+    transform: scale(1.1);
+}
+
+/* Overlay mờ toàn màn hình */
+#overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* Bảng menu */
+#menuCard {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    animation: fadeIn 0.3s ease;
+    min-width: 400px;
+}
+
+#menuCard h1 {
+    text-align: center;
+}
+
+.menu-btn {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.menu-btn:hover {
+    transform: scale(1.05);
+}
+
+.vocab-btn {
+    background-color: #10b981;
+    color: white;
+}
+
+.vocab-btn:hover {
+    background-color: #059669;
+}
+
+.match-btn {
+    background-color: #f59e0b;
+    color: white;
+}
+
+.match-btn:hover {
+    background-color: #d97706;
+}
+
+.quiz-btn {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.quiz-btn:hover {
+    background-color: #2563eb;
+}
+
+#vocabManager {
+    display: none;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 650px;
+    animation: fadeIn 0.3s ease;
+    text-align: center;
+}
+
+#vocabManager h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: #111827;
+}
+
+#vocabManager input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: #f9fafb;
+    transition: border 0.2s;
+}
+
+#vocabManager input:focus {
+    border-color: #6366f1;
+    outline: none;
+    background-color: #fff;
+}
+
+.backBtn {
+    margin-top: 10px;
+    padding: 12px 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#menuCard .backBtn:hover {
+    transform: scale(1.02);
+}
+
+#vocabManager button:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.02);
+}
+
+#vocabList {
+    margin-top: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+    font-size: 15px;
+    color: #111827;
+}
+
+.vocab-header,
+.vocab-row {
+    display: grid;
+    grid-template-columns: 10% 30% 35% 25%;
+    align-items: center;
+    padding: 10px 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.vocab-header {
+    font-weight: 600;
+    background-color: #f3f4f6;
+    border-radius: 8px 8px 0 0;
+    color: #374151;
+}
+
+.vocab-row {
+    background: #ffffff;
+    transition: background-color 0.2s;
+}
+
+.vocab-row:hover {
+    background-color: #f9fafb;
+}
+
+.vocab-row .actions {
+    display: flex;
+    gap: 8px;
+}
+
+.vocab-row button {
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.edit-btn {
+    background-color: #10b981;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #059669;
+}
+
+.delete-btn {
+    background-color: #ef4444;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+}
+
+.delete-test {
+    position: fixed;
+    top: 18%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #FFFFFF;
+    box-shadow:
+        0px 8px 8px -4px #10182808,
+        0px 20px 24px -4px #10182814;
+    border-radius: 8px;
+    width: 480px;
+    height: 230px;
+}
+
+.delete-test .delete-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    padding-left: 17px;
+    padding-bottom: 10px;
+    font-weight: 500;
+    font-size: 23.3px;
+    line-height: 30px;
+    letter-spacing: 0px;
+    border-bottom: 1px solid #caccce;
+}
+
+.delete-test .delete-head button {
+    padding-right: 22px;
+    color: #818181;
+    border: none;
+    background-color: white;
+    font-size: 40px;
+}
+
+.delete-test .delete-main p {
+    padding: 30px 14px 30px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    border-bottom: 1px solid #caccce;
+}
+
+.delete-test .delete-footer {
+    padding-top: 30px;
+    display: flex;
+    justify-content: end;
+    gap: 23px;
+    padding-right: 20px;
+
+}
+
+.delete-test .delete-footer button {
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 14px;
+    letter-spacing: 0px;
+    transition: 0.3s;
+}
+
+.delete-test .delete-footer .btn-huy {
+    background-color: #6C757D;
+    border: 1px solid #6C757D;
+}
+
+.delete-test .delete-footer .btn-huy:hover {
+    transform: scale(1.2);
+}
+
+.delete-test .delete-footer .btn-confirm-delete {
+    background-color: #DC3545;
+    border: 1px solid #DC3545;
+}
+
+.delete-test .delete-footer .btn-confirm-delete:hover {
+    transform: scale(1.2);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Đảm bảo container chính không bị ảnh hưởng bởi overlay */
+.container-students {
+    position: relative;
+}
+
+/* Overlay cho nội dung văn bản */
+.overlayContentText {
+    display: none; /* Ẩn overlay mặc định */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Nền mờ */
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.3s ease; /* Hiệu ứng chuyển đổi mượt mà */
+}
+
+/* Kích hoạt overlay khi có lớp active */
+.overlayContentText.active {
+    display: flex;
+    opacity: 1;
+}
+
+/* Modal cho nội dung văn bản */
+.totalAddContentText {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 900px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Tiêu đề trong modal */
+.totalAddContentText h2 {
+    margin-top: 0;
+    color: #333;
+    font-size: 24px;
+}
+
+/* Kiểu cho nút trong modal nội dung văn bản */
+.totalAddContentText button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+    transition: background-color 0.2s ease;
+}
+
+/* Nút lưu */
+.totalAddContentText button#saveContentText {
+    background: #ff6f61;
+    color: #fff;
+}
+
+/* Nút hủy */
+.totalAddContentText button#cancelContentText {
+    background: #ddd;
+    color: #333;
+}
+
+/* Hiệu ứng hover cho nút */
+.totalAddContentText button:hover {
+    opacity: 0.9;
+}
+
+/* Ẩn nút thêm nội dung khi overlay hiển thị */
+.addContentTextBtn-hidden {
+    display: none !important;
+}
+
+/* Kiểu cho trình soạn thảo CKEditor */
+#editor {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
